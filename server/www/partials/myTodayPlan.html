@@ -1,0 +1,100 @@
+﻿<ion-view>
+    <ion-content>
+        <div class="list list-inset">
+            
+              <div  ng-if="deviation==0">
+            <div class="select-component">
+
+                <div class="label">
+                    <div class="label-text">Work Type </div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div  class="input-css" ng-if="TPDCR_Deviation==0&&devAppr!=4">
+                            {{(Mypln.worktype.selected.id| getValueforIDD : {'collection' : worktypes}).name || ("Select the Work Type" | translate) }}
+                        </div>
+                        <div  class="input-css" ng-if="TPDCR_Deviation==1||devAppr==4" ng-click="vibrate();openModal('mas_worktype', 101)">
+                                {{(Mypln.worktype.selected.id| getValueforIDD : {'collection' : worktypes}).name || ("Select the Work Type" | translate) }}
+                            </div>
+                    </div>
+                </div>
+            </div>
+            <div class="select-component" ng-hide="view_MR" ng-if="Mypln.worktype.selected.FWFlg == 'F' || Mypln.worktype.selected.TerrSlFlg == 'Y'">
+                <div class="label">
+                    <div class="label-text">Headquarters</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div class="input-css" ng-click="openModal('subordinate_master', 103)">
+                            {{(Mypln.subordinate.selected.id| getValueforIDD : {'collection' : subordinates}).name || ("Select the Fieldforce" | translate)  }}
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="select-component" ng-if="Mypln.worktype.selected.FWFlg == 'F' || Mypln.worktype.selected.TerrSlFlg == 'Y'">
+                <div class="label">
+                    <div class="label-text">{{wrk_area_Name}}</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box"  ng-if="stp!=0">
+                        <div class="input-css" ng-click="openModal('town_master', 102, Mypln.subordinate.selected.id)">
+                            {{(Mypln.cluster.selected.id| getValueforIDD : {'collection' : myTpTwns}).name || ("Select the "+wrk_area_Name | translate)  }}
+                        </div>
+                    </div>
+					 <div class="input-box" ng-if="stp==0">
+                        <div class="input-css" ng-click="openModal('stp_master', 216, Mypln.subordinate.selected.id)">
+                            {{(Mypln.stp.selected.id| getValueforIDD : {'collection' : stps}).name || "Select the "+wrk_area_Name  | translate }}
+                        </div>
+                    </div>
+                </div>
+            </div>            
+			
+            <div class="select-component" style="height:100%;">
+                <div class="label">
+                  <!--  <div class="label-text">{{remarksCap}}</div>-->
+				  
+					<div class="label-text">{{remarksCapM}}</div>
+                </div>
+                <textarea ng-model="Mypln.remarks" rows="5" class="textarea-css" ng-click="vibrate();">                     
+
+                </textarea>
+            </div>  <br/>       
+               <div class="select-component" style="height:100%;" ng-if="newRefDet==0&&salesMgr==0">
+                <div class="label">
+                  <!--  <div class="label-text">{{remarksCap}}</div>-->
+				  
+					<div class="label-text">Call Planned</div>
+                </div>
+                <textarea ng-model="Mypln.callplanned" rows="5" class="textarea-css" ng-click="vibrate();">                     
+
+                </textarea>
+            </div>    
+<br/>
+            <ion-checkbox ng-if="TPDCR_Deviation==0&&devAppr!=4" ng-model="isChecked" ng-change="daviateCheck(item)" ng-init='isChecked=false'>
+                Deviate
+                </ion-checkbox>
+                <br />
+            <div ng-if="Mypln.worktype.selected.FWFlg != 'F'" class="note">
+               <b>Note:-</b> Overwrite your Daily Call Report Automatically.
+
+            </div> 
+        </div>  
+            <div  ng-if="deviation==1">
+                    <div class="select-component" style="height:100%;">
+                       <div class="label">
+                           <div class="label-text">Reason</div>
+                       </div>
+                       <textarea ng-model="dev.reason" rows="5" class="textarea-css" ng-click="vibrate();">                     
+       
+                       </textarea>
+                   </div>   
+             </div> 
+        </div>
+    </ion-content>
+    <ion-footer-bar class="bar-dark">
+        <button class="button buttonClear  button-balanced pull-right" ng-click="vibrate();save()">Submit</button>
+        <button  ng-if="deviation==1" class="button buttonClear button-assertive pull-left"  ng-click="vibrate();closeDev()">Close</button>
+        <button  ng-if="deviation==1" class="button buttonClear  button-balanced pull-right" ng-click="vibrate();saveDev()">Submit</button>
+
+    </ion-footer-bar>
+</ion-view>

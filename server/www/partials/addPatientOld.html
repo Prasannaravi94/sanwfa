@@ -1,0 +1,246 @@
+<ion-view>
+<style>
+table_spec, th{
+    border: 1px solid #cc2311;
+}
+</style>
+    <ion-content>
+        <div class="list list-inset">
+           
+			 <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Patient Name</div>
+                </div>
+                <div class="select-box">
+			 <div class="row">
+			 <div class="col-20">
+			 	<select  ng-model="data.sign_of_respect" ng-change="showSelectMonthDOB(data.sign_of_respect)" style="height:100%;width:100%">
+                 <option value="Mr"  ng-selected="data.sign_of_respect=='Mr'">Mr</option>
+				  <option value="Ms"  ng-selected="data.sign_of_respect=='Ms'">Ms</option>
+                 <option value="Mrs" ng-selected="data.sign_of_respect=='Mrs'">Mrs</option>
+                 
+            </select>   </div>
+			<div class="col">
+                    <div class="input-box" style="height:100%;width:100%">
+                        <input type="text" style="height:100%;width:100%" class="input-css" ng-model="data.Name_Of_Patient" placeholder="Enter Name of the Patient">     
+                    </div></div>
+					</div>
+                </div>
+            </div><br/>
+           <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Patient Mobile No</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="tel" class="input-css" ng-model="data.Patient_Mobile_No" placeholder="Enter the Mobile No">     
+                    </div>
+                </div>
+            </div>
+            <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Patient UHID</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="data.ID_No" placeholder="Patient UHID">     
+                    </div>
+                </div>
+            </div>
+		 <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Patient Age</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="data.Patient_Age" placeholder="Patient Age">     
+                    </div>
+                </div>
+            </div>
+			    <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Doctor</div>
+                </div>
+				
+                <div class="select-box">
+                    <div class="input-box">
+                        <!--<div class="input-css" ng-click="openModal(refDoctors, 219)">-->
+						<div class="input-css" ng-click="openModal('doctor_master',219, fmcgData.subordinate.selected.id)">
+                            {{(fmcgData.refDoctor.selected.id| getValueforIDD : {'collection' : doctors}).name  || ("Select the Referred Doctor" | translate) }}
+                        </div>
+                    </div>
+                </div>
+            </div>
+		<table class="table_spec" style="margin-top: -31px;">
+					<tbody>
+						<tr>
+						<th style="width:200px"><b>Clinic Name</b> </th>&nbsp;&nbsp;&nbsp;&nbsp;
+						<th style="width:200px"><b>Qualification</b> </th>&nbsp;&nbsp;&nbsp;&nbsp;
+						<th style="width:200px"><b>Mobile Number</b> </th>&nbsp;&nbsp;&nbsp;&nbsp;
+						<th style="width:200px"><b>Speciality</b> </th>
+						</tr>
+						<tr>
+						<th style="width:200px">{{ fmcgData.refDoctor.Ref_Hospital_Name}}</th>
+						<th style="width:200px">{{fmcgData.refDoctor.Ref_Doc_Qualification }}</th>
+						<th style="width:200px">{{fmcgData.refDoctor.Ref_Doc_Mobile_No }}</th>
+						<th style="width:200px">{{fmcgData.refDoctor.Ref_Doc_Speciality }}</th>
+						</tr>
+					</tbody>
+				</table><br/>
+						<table class="table_spec" style="margin-top: -31px;">
+					<tbody>
+						<tr>
+						<th style="width:200px"><b>Area</b> </th>&nbsp;&nbsp;&nbsp;&nbsp;
+						<th style="width:200px"><b>Category</b> </th>
+						
+						</tr>
+						<tr>
+						<th style="width:200px">{{ fmcgData.refDoctor.Ref_Doc_Town}}</th>
+							<th style="width:200px">{{fmcgData.refDoctor.Ref_Doc_Category }}</th>
+						
+							</tr>
+					</tbody>
+				</table><br/>
+				 <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Manipal Unit Name</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                       
+                    <div class="input-css" ng-click="openModal(hospBranch, 218)">
+                            {{(fmcgData.hospitBranch.selected.id| getValueforIDD : {'collection' : hospBranch}).name || ("Select the Branch Name" | translate) }}
+                        </div>                        
+                    </div>
+                </div>
+            </div>
+			<div><span style="color:green;font-weight:bold">Sales Team Emp Name:</span><span style="font-weight:bold;color:green;">{{sf_name}}</span>
+		</div>	<br/>
+				<table class="table_spec" style="margin-top: -31px;">
+					<tbody>
+						<tr>
+						<th style="width:200px"><b>Emp No</b> </th>&nbsp;&nbsp;&nbsp;&nbsp;
+						<th style="width:200px"><b>Unit Name</b> </th>&nbsp;&nbsp;&nbsp;&nbsp;
+						<th style="width:200px"><b>Reporting Manager</b> </th>&nbsp;&nbsp;&nbsp;&nbsp;
+						<th style="width:200px"><b>Mobile Number</b> </th>
+						</tr>
+						<tr>
+						<th style="width:200px">{{sf_emp_id}}</th>
+						<th style="width:200px">{{fmcgData.hospitBranch.name}}</th>
+						<th style="width:200px">{{reporting_to_sf_name}}</th>
+						<th style="width:200px">{{sf_mobile}}</th>
+						</tr>
+					</tbody>
+				</table><br/>
+					 <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Sales Manipal Unit Name</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                       
+                    <div class="input-css" ng-click="openModal(hospBranch, 218)">
+                            {{(fmcgData.hospitBranch.selected.id| getValueforIDD : {'collection' : hospBranch}).name || ("Select the Branch Name" | translate) }}
+                        </div>                        
+                    </div>
+                </div>
+            </div>
+             <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Referral Area</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="data.Patient_Town" placeholder="Patient Town">     
+                    </div>
+                </div>
+            </div>
+            
+		  <div class="select-component" ng-hide="true">
+                <div class="label">
+                    <div class="label-text">Email Id</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="data.Patient_Email_ID" placeholder="Email Id">     
+                    </div>
+                </div>
+            </div>
+			  
+                  
+			          <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Guardian Name</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="data.Patient_Guardian_Name" placeholder="Gardian Name">     
+                    </div>
+                </div>
+            </div>
+		
+           
+			        
+			    <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Guardian Mobile No</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="tel" class="input-css" ng-model="data.Patient_G_Mobile_No" placeholder="Enter the Gardian Mobile No">     
+                    </div>
+                </div>
+            </div>
+	
+			    <div class="select-component">
+                <div class="label">
+                 <div class="label-text">Referred Doctor</div>
+				 
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="data.Ref_To_Whome" placeholder="Referred to Whom">     
+                    </div>
+                </div>
+            </div>
+			 <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Speciality</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="data.Ref_To_Speciality" placeholder="Enter the Speciality">     
+                    </div>
+                </div>
+            </div>
+            <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Procedure</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="data.Ref_Doc_Procedure" placeholder="Enter the Procedure">     
+                    </div>
+                </div>
+            </div>
+			 <div class="select-component1">
+
+                <div class="label">
+                    <div class="label-text">Additional Information</div>
+					
+                </div>
+                <textarea ng-model="data.Ref_Doc_Add_Info" rows="5" class="textarea-css" ng-click="vibrate();" placeholder="Additional Information">
+                     
+                </textarea>
+            </div>
+        </div>
+
+    </ion-content>
+
+</ion-view>
+
+<ion-footer-bar class="bar-dark">
+
+    <button class="button buttonClear pull-right" ng-click="vibrate();save()">Save</button>
+</ion-footer-bar>
+

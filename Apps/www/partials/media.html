@@ -1,0 +1,55 @@
+<ion-view class="ion-viewport">
+    <ion-content class="screen-parent">
+
+<!--<div class="row"> 
+    <ng-audio-recorder   audio-model="recorded" show-player="true" time-limit="timeLimit">
+        <div class="col" >
+            <div   class="div" >
+                <div class="div-cont" style='width: auto;border-radius: 20px;'  >
+                    <a><img  width="50" height="49" src="img/mic.png"></a>
+                    <label>Audio-File-1201</label><br />
+                <a><img  width="50" height="49" src="img/play.png" ng-click="start_audio()" ></a>
+                <a><img  width="50" height="49" src="img/send1.png" ng-click="send()" ></a>                     
+                <a><img  width="50" height="49" src="img/undo.png" ng-click="start()" ></a>
+            </div>
+                </div>
+        </div>
+    </ng-audio-recorder>
+</div>-->
+        <div class="row"   style="padding:0px;">
+	<div class="col"> 
+		<div class="div1" ng-click="vibrate();"  style="display:block;">
+		<div class="div-cont" style="display:block;border-radius: 20px; margin: 5px 0px;height: 80px; "  ng-repeat="(i, Prodtv) in mediadetails">
+            <div class="row" style="display:none;"><b>Nainar</b></div>         
+                <div class="row">
+             <div class="col-20"> <a>
+                 <img width="50" height="49" src="img/mic.png" ng-if="Prodtv.content_type.indexOf('audio')>-1">
+                 <img width="50" height="49" src="img/video1.png" ng-if="Prodtv.content_type.indexOf('audio')<=-1">
+                                  </a>
+
+             </div>
+
+              <div class="col-67" style="overflow: hidden;"><label style="vertical-align: middle;line-height: 50px;white-space:nowrap;text-overflow:ellipsis;"> {{Prodtv.file_name}}</label></div>
+
+         <div class="col-10"><img width="50" height="49" src="img/play1.png" ng-click="download(Prodtv.file_name,Prodtv.content_type)"></div> 
+            </div>
+		<!--<div class="row">
+            <div class="col-10"></div>
+                <div class="col-25"><img width="50" height="49" src="img/play1.png" ng-click="start_audio()"></div> 
+
+		</div>-->
+             
+		</div></div>
+	</div>
+
+    </div>
+      
+          
+		
+  
+    </ion-content>
+     <!--<ion-footer-bar >
+        <marquee direction="left" style="color:red;font-weight:bold;" id="footer">After Adding the New Listed Doctors on web kindly do Master SYNC</marquee>
+
+   </ion-footer-bar>-->
+</ion-view>

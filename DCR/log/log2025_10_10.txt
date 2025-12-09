@@ -1,0 +1,54 @@
+Log Entry :10 October 2025 14:57:13 SF :MR0551 Call Date : 10/10/2025 00:00:00 Error on:Msl:54390
+msg:Error converting data type nvarchar to numeric.
+Data:{"SFCode":"MR0551","EDate":"10/10/2025","Rem":"","STime":"2025-10-10 14:53:00","CurrDt":"10/10/2025","Wtyp":"189","SFTyp":"1","DCRType":"0","ETime":"2025-10-10T09:27:12.819Z","SysIP":"117.99.233.164","ETyp":"Mobile","FWFlg":"F","ETabs":"D,I,C,S,U","HLeave":"","Msl":[{"sf":{"val":"MR0551"},"twn":{"val":3301,"txt":"GOPALGANJ"},"ses":{"val":"E","txt":"Evening"},"tm":{"val":"","txt":""},"hos":{"val":"15374","txt":"ARVINDO HOSPITAL"},"cus":{"val":"54390","txt":"ARVIND SHARMA - SRG"},"pob":{"val":"","txt":""},"jw":{"val":"MR0551$$MGR0203","txt":"SELF, KUMAR AMIT SINGH - AM - PATNA, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":""},"twn":{"val":"","txt":""},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"","txt":""},"pob":{"val":"","txt":""},"jw":{"val":"MR0551$$MGR0203","txt":"SELF, KUMAR AMIT SINGH - AM - PATNA, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}],"Cip":[],"Chm":[],"Stk":[],"Hos":[],"Udr":[]}
+NwData:System.Collections.Generic.List`1[Bus_Objects.DCREntry+NewCus]
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:SaveDCRDetTemp(992,21)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:SaveDCRDetTemp(370,21)
+d:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(289,29)
+----------------------------------------------------------------------------------------------------------
+Log Entry :10 October 2025 14:59:35 SF :MR0551 Call Date : 10/10/2025 00:00:00 Error on:Msl:54390
+msg:Error converting data type nvarchar to numeric.
+Data:{"SFCode":"MR0551","EDate":"10/10/2025","Rem":"","STime":"2025-10-10 14:53:00","CurrDt":"10/10/2025","Wtyp":"189","SFTyp":"1","DCRType":"0","ETime":"2025-10-10T09:29:33.226Z","SysIP":"117.99.233.164","ETyp":"Mobile","FWFlg":"F","ETabs":"D,I,C,S,U","HLeave":"","Msl":[{"sf":{"val":"MR0551"},"twn":{"val":3301,"txt":"GOPALGANJ"},"ses":{"val":"E","txt":"Evening"},"tm":{"val":"","txt":""},"hos":{"val":"15374","txt":"ARVINDO HOSPITAL"},"cus":{"val":"54390","txt":"ARVIND SHARMA - SRG"},"pob":{"val":"","txt":""},"jw":{"val":"MR0551$$MGR0203","txt":"SELF, KUMAR AMIT SINGH - AM - PATNA, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":""},"twn":{"val":"","txt":""},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"","txt":""},"pob":{"val":"","txt":""},"jw":{"val":"MR0551$$MGR0203","txt":"SELF, KUMAR AMIT SINGH - AM - PATNA, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}],"Cip":[],"Chm":[],"Stk":[],"Hos":[],"Udr":[]}
+NwData:System.Collections.Generic.List`1[Bus_Objects.DCREntry+NewCus]
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:SaveDCRDetTemp(992,21)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:SaveDCRDetTemp(370,21)
+d:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(289,29)
+----------------------------------------------------------------------------------------------------------
+Log Entry :10 October 2025 15:30:11 SF :MR0551 Call Date : 10/10/2025 00:00:00 Error on:Msl:54390
+msg:Error converting data type nvarchar to numeric.
+Data:{"SFCode":"MR0551","EDate":"10/10/2025","Rem":"","STime":"2025-10-10 15:27:00","CurrDt":"10/10/2025","Wtyp":"189","SFTyp":"1","DCRType":"0","ETime":"2025-10-10T10:00:10.443Z","SysIP":"117.99.224.164","ETyp":"Mobile","FWFlg":"F","ETabs":"D,I,C,S,U","HLeave":"","Msl":[{"sf":{"val":"MR0551"},"twn":{"val":3301,"txt":"GOPALGANJ"},"ses":{"val":"E","txt":"Evening"},"tm":{"val":"","txt":""},"hos":{"val":"15374","txt":"ARVINDO HOSPITAL"},"cus":{"val":"54390","txt":"ARVIND SHARMA - SRG"},"pob":{"val":"","txt":""},"jw":{"val":"MR0551$$MGR0203","txt":"SELF, KUMAR AMIT SINGH - AM - PATNA, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":""},"twn":{"val":"","txt":""},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"","txt":""},"pob":{"val":"","txt":""},"jw":{"val":"MR0551$$MGR0203","txt":"SELF, KUMAR AMIT SINGH - AM - PATNA, "},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}],"Cip":[],"Chm":[],"Stk":[],"Hos":[],"Udr":[]}
+NwData:System.Collections.Generic.List`1[Bus_Objects.DCREntry+NewCus]
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:SaveDCRDetTemp(992,21)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:SaveDCRDetTemp(370,21)
+d:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(289,29)
+----------------------------------------------------------------------------------------------------------

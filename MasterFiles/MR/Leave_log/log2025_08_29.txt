@@ -1,0 +1,9 @@
+Log Entry :29 August 2025 14:38:50 SF :MR5044 Leave_Id : 52845
+msg:Transaction (Process ID 153) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :29 August 2025 14:38:57 SF :MR5044 Leave_Id : 52845
+msg:Transaction (Process ID 153) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :29 August 2025 14:39:38 SF :MR5044 Leave_Id : 52845
+msg:Transaction (Process ID 90) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------

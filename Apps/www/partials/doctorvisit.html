@@ -1,0 +1,43 @@
+<!-- Git Repo: https://github.com/Russian60/flex-calendar -->
+<ion-view>
+    <ion-content>
+       
+        <div  style="margin-top: 1px;height=50%;"  ng-if="show == 0">
+            
+            <flex-calendar options="options" events="events"></flex-calendar>
+           
+        </div>
+        
+         <div style="background-color:#f6eee"  ng-if="show == 1">
+		 <div class="list" >
+        <div class="list list-inset">
+        <div style="display:block;background-color:#f5b6b6;border:solid 1px #e45a5a;padding:4px;font-weight:bolder">Date:{{clickdate}}</div>
+        <br/>
+            
+        </div>
+		<div ng-repeat="(i,x) in dayEvent" style="background-color: rgb(241, 241, 241)">
+  <div class="row">
+      <div class="col col-10">
+      {{i+1}}
+  </div>
+  <div class="col" style="color:#52d552;font-weight:bold" ng-if="x.color!=0">
+      {{x.Trans_Detail_Name}}
+  </div>
+<div class="col" ng-if="x.color==0">
+      {{x.Trans_Detail_Name}}
+  </div>
+
+  
+</div>
+
+</div>  
+		</div>
+        </div>
+       
+    </ion-content>
+<ion-footer-bar class="bar-dark" ng-if="show == 1">
+        <button class="button button-assertive buttonClear pull-left" ng-click="vibrate();close()">
+           Close
+        </button>
+    </ion-footer-bar>
+</ion-view>

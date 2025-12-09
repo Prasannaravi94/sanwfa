@@ -1,0 +1,225 @@
+<ion-view>
+    <ion-content>
+
+        <div class="list list-inset" >
+            <ion-radio style="display: none" ng-model="fmcgData.rx" ng-value="1" ng-init="fmcgData.rx = 1">Rx</ion-radio>
+            <ion-radio style="display: none" ng-model="fmcgData.rx" ng-value="0">Non Rx</ion-radio>
+            <br> 
+			<div class="select-component" ng-if="fmcgData.customer.selected.id == 1&&activityneed==0&&single_activity!=0">
+
+                <div class="label">
+                    <div class="label-text">{{ActivityCap}}</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div class="input-css" ng-click="vibrate();openModal('activity_master', 220)">
+                            {{fmcgData.activityList.activityNames || "Select "+ActivityCap}}
+                        </div>   
+
+                    </div>
+                </div>
+            </div>  
+				<div class="select-component" ng-if="fmcgData.customer.selected.id == 1&&activityneed==0&&single_activity==0">
+
+                <div class="label">
+                    <div class="label-text">{{ActivityCap}}</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div class="input-css" ng-click="vibrate();openModal('activity_master', 221)">
+                            {{fmcgData.activityList.activityNames || "Select "+ActivityCap}}
+                        </div>   
+
+                    </div>
+                </div>
+            </div>  
+            <div class="select-component"   ng-if="call_feed_enterable!=0">
+
+                <div class="label">
+                    <div class="label-text" >{{CallFeedbackCap}}</div>                    
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div  class="input-css"  ng-if="fmcgData.rx" ng-click="vibrate();openModal('report_template_master', 12)">
+                            {{(fmcgData.rx_t| getValueforIDD : {'collection' : reportTemplates}).name || ("Select the "+CallFeedbackCap | translate)}}
+                        </div>                       
+                                            
+                    </div>
+                </div>
+		
+				
+            </div>
+			         <div class="select-component1"  ng-if="call_feed_enterable==0">
+
+                <div class="label">
+                    <div class="label-text" >{{CallFeedbackCap}}</div>                    
+                </div>
+           
+				 <textarea ng-model="fmcgData.rx_t" rows="5" class="textarea-css" ng-click="vibrate();" placeholder="Enter the Call Feedback">
+                     
+                </textarea>
+				
+            </div>
+			
+			<div  ng-if="call_feed_enterable==0"><br></div>
+      
+
+             <div class="select-component" ng-if="NextVst==0&& fmcgData.customer.selected.id == 1">
+
+                <div class="label">
+                    <div class="label-text">Next Visit Date</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                     <input  type="text" next-date-calendar="" ng-model="fmcgData.nextvisit" placeholder="Next Visit Date"  class="input-css"  readonly/>
+              </div>
+                </div>
+            </div>  
+			    <!--  <div class="select-component" ng-if="call_feed_enterable!=0">
+
+                <div class="label">
+                    <div class="label-text" >Template</div>                    
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                       <div  class="input-css"  ng-click="vibrate();openModal('nonreport_template_master', 15)">
+                            {{(fmcgData.nrx_t| getValueforIDD : {'collection' : nonreportTemplates}).name || ("Select the Template" | translate)}}
+                        </div>                     
+                                            
+                    </div>
+                </div>
+            </div>-->
+			  
+            <div class="select-component1">
+			<div   style="position: absolute;right: 8px;z-index:8" >
+				<button style="background-color: #6e6c6b;color: white;"  ng-click="vibrate();openModal('nonreport_template_master', 15)"><i class="icon ion-arrow-right-c"></i></button>
+			</div>   
+<!--  ng-if="call_feed_enterable!=0"-->
+                <div class="label">
+                    <div class="label-text">{{remarksCap}}</div>
+					
+                </div>
+                <textarea ng-model="fmcgData.remarks" rows="5" class="textarea-css" ng-click="vibrate();" placeholder="Enter the {{remarksCap}} ( or ) Select from Template">
+                     
+                </textarea>
+            </div><br/>
+			  <div class="select-component1" ng-if="fmcgData.customer.selected.id == 1">
+
+                <div class="label">
+                    <div class="label-text">Line Of Action </div>
+					
+                </div>
+                <textarea ng-model="fmcgData.lineOfAction" rows="5" class="textarea-css" ng-click="vibrate();" placeholder="Enter the Line Of Action">
+                     
+                </textarea>
+            </div>
+        </div>
+        <div class="row1 moveDown">
+		<div class = "col col-25 col-offset-2" style="float:left;" ng-if="(fmcgData.worktype.selected.FWFlg == 'F' && fmcgData.customer.selected.id == 1) || MISDt.currentid == 1">
+                <div class='buttonC-container pull-left' ng-click="sc_listed();">
+                    <img  width="45" height="44" src="img/1_Doctor.png">
+                    <div class='buttonC-text'>{{DrCap}}</div>
+                </div>
+            </div>
+			<div class = "col col-25 col-offset-2" style="float:left;" ng-if="(fmcgData.worktype.selected.FWFlg == 'F' && fmcgData.customer.selected.id == 2) || MISDt.currentid == 2">
+                <div class='buttonC-container pull-left' ng-click="sc_listed();">
+                    <img  width="45" height="44" src="img/2_Chemist.png">
+                    <div class='buttonC-text'>Chemist</div>
+                </div>
+            </div>
+			<div  class = "col col-25 col-offset-2" style="float:left;" ng-if="(fmcgData.worktype.selected.FWFlg == 'F' && fmcgData.customer.selected.id == 3) || MISDt.currentid == 3">
+                <div class='buttonC-container pull-left' ng-click="sc_listed();">
+                    <img  width="45" height="44" src="img/3_Stockist.png">
+                    <div class='buttonC-text'>Stockist</div>
+                </div>
+            </div>
+			<div class = "col col-25 col-offset-2" style="float:left;" ng-if="(fmcgData.worktype.selected.FWFlg == 'F' && fmcgData.customer.selected.id == 4) || MISDt.currentid == 4">
+                <div class='buttonC-container pull-left' ng-click="sc_listed();">
+                    <img  width="45" height="44" src="img/4_Unlisted.png">
+                    <div class='buttonC-text'>UnListed Dr</div>
+                </div>
+            </div>
+            <div  class = "col col-25 col-offset-2" style="float:left;" ng-if="(fmcgData.worktype.selected.FWFlg == 'F' && fmcgData.customer.selected.id == 5) ">
+                <div class='buttonC-container pull-left' ng-click="sc_listed();">
+                    <img  width="45" height="44" src="img/4_Unlisted.png">
+                    <div class='buttonC-text'>CIP</div>
+                </div>
+            </div>
+            <div  class = "col col-25 col-offset-2" style="float:left;" ng-if="(fmcgData.worktype.selected.FWFlg == 'F' && fmcgData.customer.selected.id == 6) ">
+                    <div class='buttonC-container pull-left' ng-click="sc_listed();">
+                        <img  width="45" height="44" src="img/4_Unlisted.png">
+                        <div class='buttonC-text'>Hospital</div>
+                    </div>
+                </div>
+			<div  class = "col col-25 col-offset-2" style="float:left;" ng-if="(fmcgData.customer.selected.id == 1 && DPNeed == 0) || (fmcgData.customer.selected.id == 2 && CPNeed == 0) || (fmcgData.customer.selected.id == 3 && SPNeed == 0) || (fmcgData.customer.selected.id == 4 && NPNeed == 0) ||(fmcgData.customer.selected.id == 5 && CIP_PNeed == 0&& cip_need == 0)||(fmcgData.customer.selected.id == 6 && HPNeed == 0) ">
+                <div class='buttonC-container pull-left' ng-click="sc_product();">
+                    <img  width="45" height="44" src="img/5_Product.png">
+                    <div class='buttonC-text'>{{prod_caption}}</div>
+                </div>
+            </div>
+			
+			<div  class = "col col-25 col-offset-2" style="float:left;" ng-if="(fmcgData.customer.selected.id == 1 && DINeed == 0) || (fmcgData.customer.selected.id == 2 && CINeed == 0) || (fmcgData.customer.selected.id == 3 && SINeed == 0) || (fmcgData.customer.selected.id == 4 && NINeed == 0) || (fmcgData.customer.selected.id == 5 && CIP_INeed == 0)||(fmcgData.customer.selected.id == 6 && HINeed == 0)">
+                <div class='buttonC-container pull-left' ng-click="sc_input();" >
+                    <img  width="45" height="44" src="img/6_Input.png">
+                    <div class='buttonC-text'>{{InputCap}}  </div>
+                </div>
+            </div>
+		<div  class = "col col-25 col-offset-2" style="float:left;" ng-if="fmcgData.customer.selected.id == 1 && RcpaNd == 0" ng-click="rcpa_multi();" >
+                <div class='buttonC-container pull-left'>
+                    <img  width="45" height="44" src="img/7_RCPA.png">
+                    <div class='buttonC-text'>RCPA </div>
+                </div>
+            </div>	</div>
+			        <div class="row1 moveDown">
+
+            <div  class = "col col-25 col-offset-2" style="float:left;"  ng-if="fmcgData.customer.selected.id == 1 && ExpenceNd == 0">
+                <div class='buttonC-container pull-left' ng-click="sc_expense();" >
+                    <img  width="45" height="44" src="img/10_expense.png">
+                    <div class='buttonC-text'>Expense </div>
+                </div>
+            </div>
+            <div  class = "col col-25 col-offset-2" style="float:left;"   ng-if="(fmcgData.customer.selected.id == 1 && DQNeed == 0) || (fmcgData.customer.selected.id == 2 && CQNeed == 0) || (fmcgData.customer.selected.id == 3 && SQNeed == 0) || (fmcgData.customer.selected.id == 4 && NQNeed == 0)||(fmcgData.customer.selected.id == 5&&CIP_QNeed==0 && cip_need == 0)||(fmcgData.customer.selected.id == 6 && HQNeed == 0) ">
+                    <div class='buttonC-container pull-left' ng-click="questionnaire();">
+                        <img  width="45" height="44" src="img/questionnaire.png">
+                        <div class='buttonC-text'>Questionnaire </div>
+                    </div>
+                </div>	
+	<div  class = "col col-25 col-offset-2" style="float:left;" ng-if="(fmcgData.customer.selected.id == 1 && DENeed == 0) || (fmcgData.customer.selected.id == 2 && CENeed == 0) || (fmcgData.customer.selected.id == 3 && SENeed == 0) || (fmcgData.customer.selected.id == 4 && NENeed == 0)||(fmcgData.customer.selected.id == 5&&CIP_ENeed==0 && cip_need == 0)||(fmcgData.customer.selected.id == 6 && HENeed == 0) ">
+					<div class='buttonC-container pull-left' ng-click="vibrate();openOptMenu()" >		
+						<img  width="45" height="44" src="img/9_PhotoCapture.png">
+						<div class='buttonC-text'>Photo Captures </div>
+					</div>
+				</div>				
+            <!--<div class="col">
+                <div class='buttonC-container left-sidepull' ng-click="vibrate();openOptMenu()">
+                    <div class="buttonC">
+                        <i class="icon ion-images footer-icon" style="line-height: 45px;"></i>
+                    </div>
+                    <div class='buttonC-text'>Photo Captures</div>
+                </div>
+            </div>-->
+        </div>
+       
+				   <div class="row moveDown" style="margin-top:50px"></div>
+
+    </ion-content>
+
+
+    <ion-footer-bar class="bar-dark">
+
+        <button style="display:none;" class="button button-assertive buttonClear pull-left" ng-click="vibrate();goBack()">
+            &nbsp;&nbsp;&nbsp;<i class="icon ion-arrow-left-c"></i>&nbsp;&nbsp;&nbsp;
+        </button>
+		<button  class="button button-balanced buttonClear pull-right" ng-if="MISDt.currentid == 1 || MISDt.currentid == 2 || MISDt.currentid == 3 || MISDt.currentid == 4|| MISDt.currentid == 5" style="margin-left:40%" ng-click="vibrate();go_list()">List</button>
+        <button class="button button-small  button-calm " ng-if="multiple_doc_need == 0 && fmcgData.customer.selected.id == 1 && MISDt.currentid == 0 &&  fmcgData.arc==undefined" ng-click="vibrate();goMain()">Main</button>
+	   
+	    
+	       
+	<!--<button class="button buttonClear  button-balanced pull-right"  ng-if="(!(multiple_doc_need == 0  || MISDt.currentid == 1 || MISDt.currentid == 2 || MISDt.currentid == 3 || MISDt.currentid == 4)) && (fmcgData.arc||fmcgData.customer.selected.id != 1||fmcgData.worktype.selected.FWFlg != 'F') " ng-click="vibrate();save()">Final Submit</button>
+	<button class="button buttonClear  button-balanced pull-right"  ng-if="(!(multiple_doc_need != 1  || MISDt.currentid ==0)) && (fmcgData.arc||fmcgData.customer.selected.id != 1||fmcgData.worktype.selected.FWFlg != 'F') " ng-click="vibrate();save()">Final Submit</button>-->
+	<button class="button buttonClear  button-balanced pull-right"  ng-if=" multiple_doc_need == 0 && fmcgData.customer.selected.id == 1 && MISDt.currentid == 0 && fmcgData.arc=undefined " ng-click="vibrate();save()">Final Submit</button>
+	<button class="button buttonClear  button-balanced pull-right"  ng-if=" MISDt.currentid ==0 && multiple_doc_need == 1" ng-click="vibrate();save()">Final Submit</button>
+	<button class="button buttonClear  button-balanced pull-right"  ng-if="(fmcgData.customer.selected.id != 1 && MISDt.currentid == 0) || fmcgData.arc" ng-click="vibrate();save()">Final Submit</button>
+	 
+    </ion-footer-bar>
+</ion-view>

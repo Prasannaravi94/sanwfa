@@ -1,0 +1,4 @@
+Log Entry :01 March 2025 20:30:27 SF :MR7938 Leave_Id : 49007
+msg:Incorrect syntax near 'going'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

@@ -1,0 +1,8 @@
+Log Entry :29 November 2025 20:23:15 SF :MR10658 Leave_Id : 54687
+msg:Incorrect syntax near 'yields'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :29 November 2025 20:28:22 SF :MR10658 Leave_Id : 54687
+msg:Incorrect syntax near 'yelder'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

@@ -1,0 +1,56 @@
+<ion-view>
+
+    <ion-content>
+        <div class="list list-inset">
+       
+		 <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Ambulance Name</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="dataAmb.amb_name" placeholder="Ambulance Name">     
+                    </div>
+                </div>
+            </div>
+			 <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Driver Name</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="dataAmb.amb_driv_name" placeholder="Driver Name">     
+                    </div>
+                </div>
+            </div>
+			 <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Ambulance Location</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="dataAmb.amb_location" placeholder="Ambulance Location">     
+                    </div>
+                </div>
+            </div>
+			 <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Contact Number</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="dataAmb.contact_num" placeholder="Contact Number">     
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </ion-content>
+
+</ion-view>
+
+<ion-footer-bar class="bar-dark">
+
+    <button class="button buttonClear pull-right" ng-click="vibrate();save()">Save</button>
+</ion-footer-bar>
+

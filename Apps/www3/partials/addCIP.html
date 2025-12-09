@@ -1,0 +1,204 @@
+<ion-view>
+
+    <ion-content>
+        <div class="list list-inset">
+            <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Cluster</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div class="input-css" ng-click="openModal('town_master', 2,sfCode)">
+                            {{(fmcgData.cluster.selected.id| getValueforIDD : {'collection' : clusters}).name || ("Select the Cluster" | translate) }}
+                        </div>                       
+                    </div>
+                </div>
+            </div>
+            <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Name</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="data.name" placeholder="CIP Name">     
+                    </div>
+                </div>
+            </div>
+            <div class="select-component" ng-if="quickadd!=0">
+                <div class="label">
+                    <div class="label-text">Institute</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div class="input-css" ng-click="openModal('hospital_master', 209,sfCode)">
+                            {{(fmcgData.hospital.selected.id| getValueforIDD : {'collection' : hospitals}).name || ("Select the Institute" | translate) }}
+                        </div>                       
+                    </div>
+                </div>
+            </div>
+            <div class="select-component"   style="padding:2px;height:160px" ng-if="quickadd!=0">
+
+                <div class="label">
+                    <div class="label-text">Address</div>
+                </div>
+                <div class="select-box">
+                <textarea ng-model="data.address" rows="5" placeholder="Enter the Address" class="textarea-css" ng-click="vibrate();">                     
+
+                </textarea>
+                </div>
+            </div>
+            <div style="display:block;background-color:#f5b6b6;border:solid 1px #e45a5a;padding:4px;font-weight:bolder" ng-if="quickadd!=0">Contacts</div>
+            <br />
+            <div class="select-component" ng-if="quickadd!=0">
+                <div class="label">
+                    <div class="label-text">Home</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="tel" class="input-css" ng-model="data.home_no" placeholder="Enter the Home Contact No">     
+                    </div>
+                </div>
+            </div>
+            <div class="select-component" ng-if="quickadd!=0">
+                <div class="label">
+                    <div class="label-text">Work</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="tel" class="input-css" ng-model="data.work_no" placeholder="Enter the Work Contact No">     
+                    </div>
+                </div>
+            </div>
+            <div class="select-component" ng-if="quickadd!=0">
+                <div class="label">
+                    <div class="label-text">Mobile</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="tel" class="input-css" ng-model="data.mob_no" placeholder="Enter the Mobile No">     
+                    </div>
+                </div>
+            </div>
+            <div style="display:block;background-color:#f5b6b6;border:solid 1px #e45a5a;padding:4px;font-weight:bolder" ng-if="quickadd!=0">Emails</div>
+            <br />
+            <div class="select-component" ng-if="quickadd!=0">
+                <div class="label">
+                    <div class="label-text">Home</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="data.home_mail" placeholder="Enter the Home Mail id">     
+                    </div>
+                </div>
+            </div>
+            <div class="select-component" ng-if="quickadd!=0">
+                <div class="label">
+                    <div class="label-text">Work</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="data.work_mail" placeholder="Enter the Work Mail id">     
+                    </div>
+                </div>
+            </div>
+            <div style="display:block;background-color:#f5b6b6;border:solid 1px #e45a5a;padding:4px;font-weight:bolder" ng-if="quickadd!=0"></div>
+            <br />
+        <div class="select-component" ng-if="quickadd!=0">
+                <div class="label">
+                    <div class="label-text">Qulification</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div class="input-css" ng-click="openModal(cipqualifications, 211)">
+                            {{(fmcgData.cipqulification.selected.id| getValueforIDD : {'collection' : cipqualifications}).name  || ("Select the Qulification" | translate) }}
+                        </div>
+                    </div>
+                </div>
+            </div>
+          
+              <!--  <div class="select-component">
+                  
+                <div class="label" ng-click="openModal(cipqualifications, 211)">
+                    <div class="label-text">Qualification
+                            <img src="img/cip_select.png" title="Select" style="height:30px;width:30px;float:right" ng-click="openModal(cipqualifications, 211)"/>
+
+                    </div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="fmcgData.cip_qualification" placeholder="Enter the Qualification (or) Select from Qualification Template">     
+                    </div>
+                </div>
+            </div>-->
+            <div class="select-component" ng-if="quickadd!=0">
+                <div class="label">
+                    <div class="label-text">Designation</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div class="input-css" ng-click="openModal(cipdesignations, 212)">
+                            {{(fmcgData.cipdesignation.selected.id| getValueforIDD : {'collection' : cipdesignations}).name  || ("Select the Designation" | translate) }}
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="select-component" ng-if="quickadd!=0">
+                <div class="label">
+                    <div class="label-text">Department</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div class="input-css" ng-click="openModal(cipdepartments, 213)">
+                            {{(fmcgData.cipdepartment.selected.id| getValueforIDD : {'collection' : cipdepartments}).name  || ("Select the Department" | translate) }}
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="select-component" ng-if="quickadd!=0">
+                <div class="label">
+                    <div class="label-text">Class</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div class="input-css" ng-click="openModal(cipclasses, 214)">
+                            {{(fmcgData.cipclass.selected.id| getValueforIDD : {'collection' : cipclasses}).name  || ("Select the Class" | translate) }}
+                        </div>
+                    </div>
+                </div>
+            </div>
+          <!--  <div class="select-component">
+                <div class="label"  ng-click="openModal(cipdesignations, 212)">
+                    <div class="label-text">Designation
+                            <img src="img/cip_select.png" title="Select" style="height:30px;width:30px;float:right" ng-click="openModal(cipdesignations, 212)"/>
+
+                    </div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="fmcgData.cip_designation" placeholder="Enter the Designation (or) Select from Designation Template">     
+                    </div>
+                </div>
+            </div>-->
+            
+        </div>
+
+    </ion-content>
+
+</ion-view>
+<div class="bar bar-dark bar-footer">
+    <button class="button buttonClear pull-left" ng-click="vibrate();goBack()">
+        <i class="icon ion-ios7-arrow-back"></i>
+    </button>
+
+
+    <button class="button buttonClear pull-right"ng-click="vibrate();goNext()"><i class="icon ion-ios7-arrow-forward"></i></button>
+</div>
+<ion-footer-bar class="bar-dark">
+    <button class="button buttonClear pull-left" ng-click="vibrate();goBack()">
+        &nbsp;&nbsp;&nbsp;<i class="icon ion-arrow-left-c"></i>&nbsp;&nbsp;&nbsp;
+    </button>
+
+
+    <button class="button buttonClear pull-right" ng-click="vibrate();save()">Save</button>
+</ion-footer-bar>
+

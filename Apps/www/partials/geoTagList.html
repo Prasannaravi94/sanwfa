@@ -1,0 +1,63 @@
+﻿<ion-view>
+    <div>
+        <div class="bar bar-subheader noborder" ng-hide="view_MR">
+            <div class="item item-input item-selectH noborder">
+                <div class="input-label cwhite">Headquarters :</div>
+                <div class="cwhite" style="width:80%;border-bottom:solid #4cff00 1px;" ng-click="openModal('subordinate_master', 58)">
+                    {{(geoTag.subordinate.selected.id| getValueforIDD : {'collection' : subordinates}).name || ("Select the Headquarters" | translate)  }}
+                </div>
+            </div>
+        </div>
+
+        <div class="bar bar-subheader noborder" style="top:{{subhdTop}};">
+            <div class="item item-input item-selectH noborder">
+                <div class="input-label cwhite">Cluster :</div>
+                <div class="cwhite" style="width:80%;border-bottom:solid #4cff00 1px;" ng-click="vibrate();openModal('town_master', 52, geoTag.subordinate.selected.id)">
+                    {{(geoTag.cluster.selected.id| getValueforIDD : {'collection' : clusters}).name  || ("Select Cluster Name" | translate)}}
+                </div>
+            </div>
+        </div>
+		 <div class="bar bar-subheader noborder" style="top:{{CntvwTopSearch}};">
+          
+                <div class="cwhite" style="width:100%;border-bottom:solid #4cff00 1px;">
+          
+            <input type="search" placeholder="Search"  id="tSearch" ng-model="searchText">
+      </div>
+      
+        </div>
+    </div>
+	
+      
+      
+            <!-- <div style="width:100%;height:100%" ng-if="SelMultiAll==1"  overflow-scroll="false" ng-click="selectPreferredData()">All</div>-->
+
+    <ion-content style ="background-color:#f6eeee;top:{{CntvwTop}};">
+        <ion-list>
+		
+            <ion-item class="item-divider">
+                Tagged Doctor
+            </ion-item>
+            <ion-item ng-repeat="item in geoCustomers| filter:searchText" ng-click="mapLocation(item,1)">
+		
+           
+			  <h2 ng-if="item.imge_name!=null&&geoTagImg==0"><img  class="image" src="{{item.visiting_card_url}}" style="width:50px;height:50px">{{item.name}}<span class="item-note" style="color:#0094ff;" ng-click="vibrate();">
+                    <span class="badge badge-assertive-location" style="margin-right: 50px;margin-right: -7px;margin-top: 0px;">{{(item.id | getValueforIDD : {'collection' : tag_data}).tagcnt }}</span><img  style="width: 44px;height: 39px;" src="img/location/9.png"></span></h2>
+           
+			  <h2 ng-if="item.imge_name==null||geoTagImg!=0">{{item.name}}<span class="item-note" style="color:#0094ff;" ng-click="vibrate();">
+                    <span class="badge badge-assertive-location" style="margin-right: 50px;margin-right: -7px;margin-top: 0px;">{{(item.id | getValueforIDD : {'collection' : tag_data}).tagcnt }}</span><img  style="width: 44px;height: 39px;" src="img/location/9.png"></span></h2>
+          
+			 </ion-item>
+            <b class="item" style="position: relative;color: #d1580d;font-size:small;text-align:center;padding:5px 20px;margin-top:-5px;" ng-hide="geoCustomers"> No Doctor Tagged</b>
+        </ion-list>
+        <span style="display:block;height:2px" ></span>
+        <ion-list>
+            <ion-item class="item-divider">
+                 Doctor List
+            </ion-item>
+            <ion-item ng-repeat="item in unGeoCustomers| filter:searchText" ng-click="mapLocation(item,0)"  ng-if="item.maxReach!=0">
+                <h2>{{item.name}}<span class="item-note" ng-click="vibrate();"><span class="badge badge-assertive-location" style="margin-right: 50px;margin-right: -7px;margin-top: 0px;" style="margin-right: 50px;">{{(item.id | getValueforIDD : {'collection' : tag_data}).tagcnt  }}</span><img  style="width: 44px;height: 39px;" src="img/location/11.png"></span></h2>
+            </ion-item>
+            <b class="item" style="position: relative;color: #d1580d;font-size:small;text-align:center;padding:5px 20px;margin-top:-5px;" ng-hide="unGeoCustomers"> No Doctor to Tag</b>
+        </ion-list>
+</ion-content>
+</ion-view>

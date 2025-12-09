@@ -1,0 +1,430 @@
+﻿<ion-view>
+  <div class="bar bar-subheader noborder"  style="height:80px">
+  <div class="row" style="height:100%">
+ <div class="col col-50">
+  <label class="item item-input">
+                 <!--  <div class="input-label">Leave From Date :</div>
+               ng-model="data.From_Date"   g-model="data.To_Date"-->
+                <input  type="text" from-date-calendar="" ng-model="campaign.start_at" placeholder="From Date" readonly  style="border-bottom:1px solid black"/>
+            </label>
+ </div>
+	 <div class="col col-50">
+              <label class="item item-input noborder">
+                 <!--  <div class="input-label">Leave To Date :</div>-->
+                <input  type="text" to-date-calendar="" ng-model="campaign.end_at"  placeholder="To Date" readonly style="border-bottom:1px solid black"/>
+            </label></div></div>
+    </div>
+    <ion-content>   
+
+	
+<br/>	<br/><br/><br/>
+<br/>
+        
+	<div ng-if="viewDet!=0">	  	  
+  <div style="color:black;font-weight:bold;float:right;background-color:#f6eeee" ng-hide="true">
+          
+                <select  ng-model="monthFrom" ng-change="showSelectMonthFrom(monthFrom)">
+                     <option value="1">January</option>
+                     <option value="2">February</option>
+                     <option value="3">March</option>  
+                    <option value="4">April</option>  
+                    <option value="5">May</option> 
+                     <option value="6">June</option>  
+                    <option value="7">July</option>  
+                    <option value="8">August</option>  
+                    <option value="9">September</option>  
+                    <option value="10">October</option> 
+                     <option value="11">November</option>  
+                    <option value="12" selected>December</option>  
+                </select>
+                <select ng-model="yearFrom" ng-change="showSelectYearFrom(yearFrom)" >
+                  <option ng-repeat="item in years" ng-selected="{{item.val==year}}" value="{{item.val}}">{{item.val}}</option>
+            
+                </select>
+
+            
+  </div></br>
+  <!--  <div style="color:black;font-weight:bold;color:green;float:right">
+    <select  ng-model="apprstatus" ng-change="showSelectStatus(apprstatus)">
+	                 <option value="Received">Received</option>
+                     <option value="Spoken">Spoken</option>
+                     <option value="Not Interested">Not Interested</option>  
+              
+                     <option value="Admitted in our Hospital">Admitted in our Hospital</option>
+                     <option value="Date for follow">Date for follow</option>  
+                  
+                </select>
+  </div>-->
+    <div style="margin-top:10px;"></div>
+        <div class="row"  style="background-color:#f6eeee">
+ 
+  <div class="col-25" style="color:black;font-weight:bold;">
+  Referral Name
+  </div>
+ 
+ 
+  <div class="col-33" style="color:black;font-weight:bold;" ng-if="oldRefDet==0">
+    Referral Doctor
+  </div>
+    <div class="col-33" style="color:black;font-weight:bold;" ng-if="newRefDet==0">
+    Referral Source
+  </div>
+  <div class="col-25" style="color:black;font-weight:bold;">
+      Status
+  </div>
+     <div class="col-20" style="color:black;font-weight:bold;">
+    view
+  </div>
+</div>
+<div ng-repeat="(i,x) in PatientDetails" style="background-color: rgb(241, 241, 241)">
+  <div class="row">
+
+
+
+  <div class="col-25">
+             {{x.Name_Of_Patient}}<br/>
+			  {{x.Patient_Mobile_No}}
+  </div>
+
+  
+   <div class="col-33" ng-if="oldRefDet==0">
+              {{x.Ref_Doc_Name}}
+  </div>
+  <div class="col-33" ng-if="newRefDet==0">
+              {{x.Ref_Source_Name}}
+  </div>
+   <div class="col-25">
+             {{x.statuss}}
+  </div>
+<div class="col-20">
+        <button class="button button-small  button-balanced" ng-click="update(x)" style="width:50px" ng-if="x.Mode_Patient=='0'&&x.statuss==null&&view_MR!=0"  ng-click="update(x)">Edit</button>
+
+        <button class="button button-small  button-balanced" style="width:50px" ng-click="view(x)">View</button>
+  </div>
+
+</div>
+
+</div>  
+</div>
+<div ng-if="viewDet==0&&newRefDet==0">
+<div class="row" >
+  <div class="col col-50" style="color:black;font-weight:bold;">
+      Patient's Name
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Name_Of_Patient}}
+  </div>
+</div>	
+<div class="row" >
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Patient's Age
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Patient_Age}}
+  </div>
+</div>
+<div class="row" >
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Branch Name
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Hospital_Name}}
+  </div>
+</div>
+<div class="row" >
+  <div class="col col-50" style="color:black;font-weight:bold;">
+      Prospect Type
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Hosp_Channel_Name}}
+  </div>
+</div>	
+<div class="row" >
+  <div class="col col-50" style="color:black;font-weight:bold;">
+      Referral Source
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Ref_Source_Name}}
+  </div>
+</div>
+<div class="row" ng-if="viewData.Ref_Source_Id==1">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Referred by
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Source_Doctor_Name}}
+  </div>
+</div>
+<div class="row" ng-if="viewData.Ref_Source_Id==1">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+      Doctor Speciality
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Source_Doctor_Special}}
+  </div>
+</div>
+<div class="row" ng-if="viewData.Ref_Source_Id==1">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+    Referral Dr Mobile Number
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Source_Doctor_Contact_No}}
+  </div>
+</div>
+<div class="row" ng-if="viewData.Ref_Source_Id==1">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+      Practicing Hospital/Clinics
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Source_Doctor_Hosp}}
+  </div>
+</div>
+<div class="row" ng-if="viewData.Ref_Source_Id==2">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+      Ambulance Location
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Amb_Loc}}
+  </div>
+</div>
+<div class="row" ng-if="viewData.Ref_Source_Id==2">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+      Driver Name
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Amb_Driv_Name}}
+  </div>
+</div>
+<div class="row" ng-if="viewData.Ref_Source_Id==2">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+      Driver Contact no
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Amb_Driv_Contact}}
+  </div>
+</div>
+<div class="row" ng-if="viewData.Ref_Source_Id==2">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+      Ambulance Name
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Amb_Name}}
+  </div>
+</div>
+<div class="row" ng-if="viewData.Ref_Source_Id==3">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Name of the person referred patient
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Source_Others_Name}}
+  </div>
+</div>
+<div class="row" ng-if="viewData.Ref_Source_Id==3">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Contact no
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Source_Others_Contact_No}}
+  </div>
+</div>
+<div class="row" ng-if="viewData.Ref_Source_Id==3">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Location
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Source_Others_Location}}
+  </div>
+</div>
+<div class="row">
+ <!-- <div class="col col-50" style="color:black;font-weight:bold;">
+     Inhouse Doctor
+  </div>-->
+    <div class="col col-50" style="color:black;font-weight:bold;">Referred to</div>
+
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Ref_To_Whome}}
+  </div>
+</div>
+<div class="row">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Speciality
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Ref_To_Whome_Speciality}}
+  </div>
+</div>
+
+<div class="row">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Referred for
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Referred_for_Name}}
+  </div>
+</div>
+<div class="row">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Appointment Date or Date of Arrival (Patient)
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Patient_Appmt_Date}}
+  </div>
+</div>
+<div class="row">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Details/Remarks
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Ref_Doc_Remarks}}
+  </div>
+</div>
+ <div class="row"  style="background-color:#f6eeee">
+
+  <div class="col col-30" style="color:black;font-weight:bold;">
+  Date
+  </div>
+
+ <div class="col col-30" style="color:black;font-weight:bold;">
+     Remarks
+  </div>
+  <div class="col col-30" style="color:black;font-weight:bold;">
+    Status
+  </div>
+   
+</div>
+<div ng-repeat="(i,x) in viewData.status" class="row" style="background-color: rgb(241, 241, 241)">
+ 
+
+
+
+  <div class="col col-30">
+             {{x.date}}
+  </div>
+
+   <div class="col col-30">
+             {{x.remarks}}
+  </div>
+   <div class="col col-30">
+              {{x.status}}
+  </div>
+ 
+
+</div>
+</div>
+<div ng-if="viewDet==0&&oldRefDet==0">	
+ 
+<div class="row" >
+  <div class="col col-50" style="color:black;font-weight:bold;">
+      Referral
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Name_Of_Patient}}
+  </div>
+</div>
+<div class="row" >
+  <div class="col col-50" style="color:black;font-weight:bold;">
+      Referral Town
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Patient_Town}}
+  </div>
+</div>
+<div class="row" >
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Referral Mobile #
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Patient_Mobile_No}}
+  </div>
+</div>
+<div class="row" >
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Referral Age
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Patient_Age}}
+  </div>
+</div>
+<div class="row" >
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Referral Guardian Name
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Patient_Guardian_Name}}
+  </div>
+</div>
+<div class="row" >
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Branch Name
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Hospital_Name}}
+  </div>
+</div>
+<div class="row" >
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Referral Doctor
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Ref_Doc_Name}}
+  </div>
+</div>
+<div class="row" ng-hide="true">
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Remarks
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Ref_Doc_Remarks}}
+  </div>
+</div>
+<div class="row" >
+  <div class="col col-50" style="color:black;font-weight:bold;">
+     Additionl Information
+  </div>
+  <div class="col col-50" style="color:black;font-weight:bold;color:green">
+    :{{viewData.Ref_Doc_Add_Info}}
+  </div>
+</div>
+ <div class="row"  style="background-color:#f6eeee">
+
+  <div class="col col-30" style="color:black;font-weight:bold;">
+  Date
+  </div>
+
+ <div class="col col-30" style="color:black;font-weight:bold;">
+     Remarks
+  </div>
+  <div class="col col-30" style="color:black;font-weight:bold;">
+    Status
+  </div>
+   
+</div>
+<div ng-repeat="(i,x) in viewData.status" class="row" style="background-color: rgb(241, 241, 241)">
+ 
+
+
+
+  <div class="col col-30">
+             {{x.date}}
+  </div>
+
+   <div class="col col-30">
+             {{x.remarks}}
+  </div>
+   <div class="col col-30">
+              {{x.status}}
+  </div>
+ 
+
+</div>
+</div>
+</ion-content>
+   <ion-footer-bar class="bar-dark">
+        <button ng-if="viewDet==0" class="button button-assertive buttonClear pull-left" ng-click="vibrate();goBack()">
+            &nbsp;&nbsp;&nbsp;<i class="icon ion-arrow-left-c"></i>&nbsp;&nbsp;&nbsp;
+        </button>
+		 <button ng-if="multipleDet==1"  class="button button-assertive buttonClear pull-left" ng-click="vibrate();goMain()">
+            &nbsp;&nbsp;&nbsp;<i class="icon ion-arrow-left-c"></i>&nbsp;&nbsp;&nbsp;
+        </button>
+    </ion-footer-bar>
+</ion-view>

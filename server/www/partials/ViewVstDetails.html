@@ -1,0 +1,68 @@
+﻿<div class="modal">
+    <ion-header-bar class="bar bar-header bar-positive">
+        <h1 class="title">{{modal.rptTitle}}</h1>
+    </ion-header-bar>
+    <ion-content style="background-color:#f6eeee;">
+	       <ion-list ng-if="modal.CustSrtNd==0">
+            <ion-item ng-repeat="(key, value) in modal.vwVstlists | groupBy:'name' | orderBy: 'name'" class="propCase">
+			
+	
+                <h2 style="color:#39ac08;"><b>{{value[0].name}}</b><span class="item-note propCase" style="color:#39ac08;white-space:nowrap !important;">{{value[0].vtime}}</span></h2>
+			<br/> 
+        <div class="row"  ng-if="modal.mode_type==1" style="background-color:#f6eeee"> 
+            <div class="col col-25" style="color:black;font-weight:bold;">Check In</div> 
+            <div class="col col-25" style="color:black;font-weight:bold;">Check Out</div>
+            <div class="col" style="color:black;font-weight:bold;"> C.O Remrks</div>
+        </div>		 
+        <div class="row" ng-if="modal.mode_type==1" ng-repeat="x in value | orderBy: 'start_time'" style="background-color: rgb(241, 241, 241)">
+            <div class="col col-25">{{x.start_time}}</div>  
+            <div class="col col-25">{{x.end_time}}</div>
+            <div class="col">{{x.checkout_remarks}}</div> 
+
+        </div>   
+				
+        <br/>
+          
+                <p>{{modal.wrk_area_Name}} : <b style="color:#7e0ca5">{{value[0].Territory}}</b></p>
+                                <p ng-if="value[0].Trans_Detail_Name!=null">Visit Time : <b style="color:#7e0ca5">{{value[0].visitTime}}</b></p>
+                                                <p ng-if="value[0].Trans_Detail_Name!=null">Mod Time : <b style="color:#7e0ca5">{{value[0].ModTime}}</b></p>
+
+                <p ng-if="value[0].WWith&&value[0].Trans_Detail_Name!=null" style="white-space:pre-wrap !important">Joint Work : <b style="color:#7e0ca5">{{value[0].WWith}}</b></p>
+                <p ng-if="value[0].products&&value[0].Trans_Detail_Name!=null" style="white-space:pre-wrap !important">Product : <b style="color:#7e0ca5">{{value[0].products}}</b></p>
+                <p ng-if="value[0].gifts&&value[0].Trans_Detail_Name!=null" style="white-space:pre-wrap !important">Input : <b style="color:#7e0ca5">{{value[0].gifts}}</b></p>
+				<p ng-if="value[0].Trans_Detail_Name!=null" style="white-space:pre-wrap !important">Call Feedback : <b style="color:#7e0ca5">{{value[0].call_feedback}}</b></p>
+				<p ng-if="value[0].Trans_Detail_Name!=null" style="white-space:pre-wrap !important">Activity : <b style="color:#7e0ca5">{{value[0].activity_names}}</b></p>
+				<!--<p ng-if="value[0].Trans_Detail_Name!=null" style="white-space:pre-wrap !important">Visit Date : <b style="color:#7e0ca5">{{value[0].visit_date}}</b></p>
+-->
+				                <p ng-if="value[0].Trans_Detail_Name!=null" style="white-space:pre-wrap !important">Line Of Action : <b style="color:#7e0ca5">{{value[0].line_of_action}}</b></p>
+
+                <p ng-if="value[0].Trans_Detail_Name!=null" style="white-space:pre-wrap !important">{{modal.remarksCap}} : <b style="color:#7e0ca5">{{value[0].remarks}}</b></p>
+            </ion-item>
+        </ion-list>
+        <ion-list  ng-if="modal.CustSrtNd!=0">
+            <ion-item ng-repeat="Vstlist in modal.vwVstlists" class="propCase">
+                <h2 style="color:#39ac08;"><b>{{Vstlist.name}}</b><span class="item-note propCase" style="color:#39ac08;white-space:nowrap !important;">{{Vstlist.vtime}}</span></h2>
+                <p>{{modal.wrk_area_Name}} : <b style="color:#7e0ca5">{{Vstlist.Territory}}</b></p>
+                <p>Visit Time : <b style="color:#7e0ca5">{{Vstlist.visitTime}}</b></p>
+                <p>Mod Time : <b style="color:#7e0ca5">{{Vstlist.ModTime}}</b></p>
+
+                <p ng-if="Vstlist.WWith" style="white-space:pre-wrap !important">Joint Work : <b style="color:#7e0ca5">{{Vstlist.WWith}}</b></p>
+                <p ng-if="Vstlist.products" style="white-space:pre-wrap !important">Product : <b style="color:#7e0ca5">{{Vstlist.products}}</b></p>
+                <p ng-if="Vstlist.gifts" style="white-space:pre-wrap !important">Input : <b style="color:#7e0ca5">{{Vstlist.gifts}}</b></p>
+				<p style="white-space:pre-wrap !important">Call Feedback : <b style="color:#7e0ca5">{{Vstlist.call_feedback}}</b></p>
+				<p style="white-space:pre-wrap !important" ng-if="modal.activityneed==0">Activity : <b style="color:#7e0ca5">{{Vstlist.activity_names}}</b></p>
+				<!--<p style="white-space:pre-wrap !important">Visit Date : <b style="color:#7e0ca5">{{Vstlist.visit_date}}</b></p>
+-->
+				                <p style="white-space:pre-wrap !important">Line Of Action : <b style="color:#7e0ca5">{{Vstlist.line_of_action}}</b></p>
+
+                <p style="white-space:pre-wrap !important">{{modal.remarksCap}} : <b style="color:#7e0ca5">{{Vstlist.remarks}}</b></p>
+            </ion-item>
+        </ion-list>
+    </ion-content>
+    <ion-footer-bar class="bar bar-footer bar-dark">
+	
+        <button class="button button-clear button-primary pull-right" ng-click="vibrate();modal.hide()">Close</button>
+		  
+
+    </ion-footer-bar>
+</div>

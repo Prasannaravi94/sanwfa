@@ -1,0 +1,33 @@
+fmcgsales@saneforce.com
+
+https://www.google.co.in/maps/@12.8340321,79.8861279,197m/data=!3m1!1e3!10m1!1e2?hl=en
+
+https://business.google.com/edit/l/09181213071113132406?hl=en&acct_rdr=1
+
+
+isnull((select Distributor_Price from Mas_Product_State_Rates where State_Code=@StatCd and Product_Detail_Code=P.Product_Detail_Code),0) DRate
+
+
+USE [Zafodo_Net]
+GO
+
+/****** Object:  StoredProcedure [dbo].[getAppProd]    Script Date: 2/23/2018 12:13:10 PM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+ALTER procedure [dbo].[getAppProd] @SF_Code as varchar(50)
+As
+begin
+	Declare @x XML,@StatCd tinyint
+	select @x = cast('<A>'+ replace(subdivision_code,',','</A><A>')+ '</A>' as xml),@StatCd=State_Code from Mas_Salesforce where SF_Code=@SF_Code
+	select cast(Product_Code_SlNo as varchar) id,Product_Detail_Name name,Prod_Detail_Sl_No pSlNo,Product_Brd_Code cateid,Division_Code,'A' ActFlg from Mas_Product_Detail P
+	inner join (select t.value('.', 'varchar(100)') as inVal from @x.nodes('/A') as x(t) where t.value('.', 'varchar(100)')<>'') as subDivs
+	on charindex(','+subDivs.inVal+',',','+P.subdivision_code+',')>0 and charindex(','+cast(@StatCd as varchar)+',',','+P.State_Code+',')>0
+	where Product_Active_Flag=0
+	group by Product_Code_SlNo,Product_Detail_Name,Prod_Detail_Sl_No,Division_Code,Product_Brd_Code
+	order by Prod_Detail_Sl_No,Product_Detail_Name
+End
+GO

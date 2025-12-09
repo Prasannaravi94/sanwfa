@@ -1,0 +1,59 @@
+<ion-view class="ion-viewport">
+    <ion-content class="screen-parent">
+
+<!--<div class="row"> 
+    <ng-audio-recorder   audio-model="recorded" show-player="true" time-limit="timeLimit">
+        <div class="col" >
+            <div   class="div" >
+                <div class="div-cont" style='width: auto;border-radius: 20px;'  >
+                    <a><img  width="50" height="49" src="img/mic.png"></a>
+                    <label>Audio-File-1201</label><br />
+                <a><img  width="50" height="49" src="img/play.png" ng-click="start_audio()" ></a>
+                <a><img  width="50" height="49" src="img/send1.png" ng-click="send()" ></a>                     
+                <a><img  width="50" height="49" src="img/undo.png" ng-click="start()" ></a>
+            </div>
+                </div>
+        </div>
+    </ng-audio-recorder>
+</div>-->
+        <div class="row"   style="padding:0px;">
+	<div class="col"> 
+		<div class="div1" ng-click="vibrate();"  style="display:block;">
+		<div class="div-cont" style="display:block;border-radius: 20px;padding: 0px;">
+            <div class="row">
+         <div class="col-20">
+
+	    	 <a><img width="50" height="49" src="img/video1.png"></a></div>
+          <div class="col-80">
+
+            <label style="vertical-align: middle;line-height: 50px;">{{fmcgData.name}}</label>
+
+          </div>
+
+            </div>
+		<div class="row" style="margin-top: -19px;">
+            <div class="col-25"></div>
+                <div class="col-25"ng-hide="true"><img width="50" height="49" src="img/play1.png" ng-click="play()"></div>
+                <div class="col-25"><img width="50" height="49" src="img/send1.png" ng-click="send()"></div>                     
+                <div class="col-25"><img width="50" height="49" src="img/undo1.png" ng-click="start()"></div>
+
+		</div>
+		<div class="row">
+            <div class="col-25"></div>
+                <div class="col-25 tex" ng-hide="true">&nbsp;&nbsp;&nbsp;Play</div>
+                <div class="col-25 tex">Send</div>                     
+                <div class="col-25 tex">Retake</div>
+		</div>
+             
+		</div></div>
+	</div>
+    </div>
+          
+		
+  
+    </ion-content>
+     <!--<ion-footer-bar >
+        <marquee direction="left" style="color:red;font-weight:bold;" id="footer">After Adding the New Listed Doctors on web kindly do Master SYNC</marquee>
+
+   </ion-footer-bar>-->
+</ion-view>

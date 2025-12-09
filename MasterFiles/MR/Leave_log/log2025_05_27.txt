@@ -1,0 +1,4 @@
+Log Entry :27 May 2025 18:15:12 SF :MR7938 Leave_Id : 50980
+msg:Incorrect syntax near 'plans'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

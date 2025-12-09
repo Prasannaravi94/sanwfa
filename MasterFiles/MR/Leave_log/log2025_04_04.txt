@@ -1,0 +1,3 @@
+Log Entry :04 April 2025 09:04:28 SF :MGR3259 Leave_Id : 49286
+msg:Transaction (Process ID 93) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------

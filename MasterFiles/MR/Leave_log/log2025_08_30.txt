@@ -1,0 +1,3 @@
+Log Entry :30 August 2025 10:32:08 SF :MR5044 Leave_Id : 52846
+msg:Transaction (Process ID 88) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------

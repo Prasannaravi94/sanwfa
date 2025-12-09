@@ -1,0 +1,8 @@
+Log Entry :23 April 2025 14:59:51 SF :MR9518 Leave_Id : 50182
+msg:Incorrect syntax near 'surgery'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :23 April 2025 15:00:46 SF :MR9518 Leave_Id : 50182
+msg:Incorrect syntax near 'surgery'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

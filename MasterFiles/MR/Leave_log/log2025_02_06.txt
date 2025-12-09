@@ -1,0 +1,8 @@
+Log Entry :06 February 2025 18:55:29 SF :MR8993 Leave_Id : 48432
+msg:String or binary data would be truncated.
+The statement has been terminated. - Insert - Catch Exception
+-------------------------------
+Log Entry :06 February 2025 18:56:49 SF :MR8993 Leave_Id : 48432
+msg:String or binary data would be truncated.
+The statement has been terminated. - Insert - Catch Exception
+-------------------------------

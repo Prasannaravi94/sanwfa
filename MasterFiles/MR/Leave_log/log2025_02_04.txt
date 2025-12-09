@@ -1,0 +1,14 @@
+Log Entry :04 February 2025 10:09:48 SF : Leave_Id : 48378
+msg:Incorrect syntax near ')'. - Insert - Catch Exception
+-------------------------------
+Log Entry :04 February 2025 10:10:15 SF : Leave_Id : 48378
+msg:Incorrect syntax near ')'. - Insert - Catch Exception
+-------------------------------
+Log Entry :04 February 2025 15:08:56 SF :MR9352 Leave_Id : 48385
+msg:String or binary data would be truncated.
+The statement has been terminated. - Insert - Catch Exception
+-------------------------------
+Log Entry :04 February 2025 15:18:03 SF :MR9352 Leave_Id : 48385
+msg:String or binary data would be truncated.
+The statement has been terminated. - Insert - Catch Exception
+-------------------------------

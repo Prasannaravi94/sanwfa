@@ -1,0 +1,9 @@
+Log Entry :29 September 2025 09:50:12 SF :MR7343 Leave_Id : 53396
+msg:Transaction (Process ID 166) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Insert - Catch Exception
+-------------------------------
+Log Entry :29 September 2025 10:22:53 SF :MGR3539 Leave_Id : 53357
+msg:Transaction (Process ID 254) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :29 September 2025 10:33:04 SF :MR9147 Leave_Id : 53416
+msg:Transaction (Process ID 247) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------

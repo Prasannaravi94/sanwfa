@@ -1,0 +1,52 @@
+﻿<ion-view>
+    <div class="bar bar-subheader">
+        <div class="list" >
+            <label class="item item-input item-date">
+                <div class="input-label cwhite">
+                    Date :
+                </div>
+                <input type="date" ng-model="dyRptDt" ng-change="getDayReports();getOfficeWorkReports()" />
+            </label>
+        </div>
+    </div>
+    
+    <ion-content class="" style="background-color:#f6eeee"><br /><br />
+        <div class="card Tbrd{{dyDCR.Desig_Code}}" ng-repeat="dyDCR in dayDCRList">
+            <h4> {{dyDCR.SF_Name}}</h4>
+            <div class="propCase">
+                <b>{{dyDCR.wtype}}</b><!--<span ng-if="dyDCR.HalfDay_FW_Type"> / {{dyDCR.HalfDay_FW_Type}}</span></b>--><br />
+                <span ng-if="dyDCR.HalfDay_FW_Type">Halfday : <b style="color:#cf9305">{{dyDCR.HalfDay_FW_Type}}</b></span>
+                <div class="item-note" ng-if="dyDCR.FWFlg=='F'||(dyDCR.FWFlg==null&&dyDCR.Drs!=0)">
+                    <table style="border-collapse:collapse" border="1">
+
+                        <tr><td>DR</td><td ng-hide="ChmNeed">CH</td><td ng-hide="StkNeed">ST</td><td ng-hide="UNLNeed" >UL</td><td  ng-if="cip_need==0">CIP</td><td  ng-if="ambulance_need!=1">Amb</td><td  ng-if="othersIns_need!=1">Otrs</td></tr>
+
+                        <tr><td ng-click="ViewDetail(dyDCR.ACode,1,dyDCR.Adate)">{{dyDCR.Drs}}</td>
+                            <td ng-hide="ChmNeed" ng-click="ViewDetail(dyDCR.ACode,2,dyDCR.Adate)">{{dyDCR.Chm}}</td>
+                            <td ng-hide="StkNeed" ng-click="ViewDetail(dyDCR.ACode,3,dyDCR.Adate)">{{dyDCR.Stk}}</td>
+                            <td ng-hide="UNLNeed"  ng-click="ViewDetail(dyDCR.ACode,4,dyDCR.Adate)">{{dyDCR.Udr}}</td>
+                            <td ng-if="cip_need==0" ng-click="ViewDetail(dyDCR.ACode,6,dyDCR.Adate)">{{dyDCR.Cip}}</td>
+						  <td ng-if="ambulance_need==0" ng-click="ViewDetail(dyDCR.ACode,7,dyDCR.Adate)">{{dyDCR.Amb}}</td>
+						  <td ng-if="othersIns_need==0" ng-click="ViewDetail(dyDCR.ACode,8,dyDCR.Adate)">{{dyDCR.Otrs}}</td>
+
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <p class="propCase rmks">{{dyDCR.remarks}}</p>
+			   <button class="button button-clear button-primary pull-left" ng-if="dyDCR.Drs!=0&& (dyDCR.FWFlg=='F'||dyDCR.FWFlg==null)&&mapViewReport==0"  ng-click="vibrate();map(dyDCR.ACode,1,dyDCR.Adate)">Map</button>
+       <br/><br />
+	   <ion-list  ng-if="officework_home==0">
+			 <h4 style="background-color:#f6eeee">Other Work</h4>
+            <ion-item ng-repeat="Vstlist in officeWork" ng-if="Vstlist.SF_Code==dyDCR.SF_Code" class="propCase">
+			
+                <h2 style="color:#39ac08;"><b>{{Vstlist.wTypeName}}</b></h2>
+                <p>Check In : <b style="color:#7e0ca5">{{Vstlist.start_time}}</b></p>
+                        <p>Check Out : <b style="color:#7e0ca5">{{Vstlist.end_time}}</b></p>          
+                <p style="white-space:pre-wrap !important">Remarks : <b style="color:#7e0ca5">{{Vstlist.remarks}}</b></p>
+            </ion-item>
+        </ion-list>
+		</div>
+		    
+    </ion-content>
+</ion-view>

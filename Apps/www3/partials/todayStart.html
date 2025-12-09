@@ -1,0 +1,48 @@
+<ion-view class="ion-viewport">
+    <ion-content class="screen-parent">
+        <div id="div1" class="screenFull" style="display:none;">
+            <div class="div-cont">
+                <img width="250" height="250" src="img/start.png" ng-click="vibrate();toStart(0)">
+            </div>
+        </div>
+        <div style="margin-top: 30%;margin: auto;width:fit-content;padding: 10px;" id="chkplan">
+            <div class="row" style="padding:0px;visibility:hidden">
+                <div class="col">
+                    <div class="div" ng-click="vibrate();" style="display:block;">
+                        <div class="div-cont" style='width: 670px;border-radius: 20px;'>
+                            <img width="50" height="49" src="img/checkin.png">
+                            <div class="tex"> mmsdmsmf</div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            <div class="row" style="padding:0px;">
+                <div class="col">
+                    <div class="div" ng-click="vibrate();
+                  active_plan(1); toStart(0);" style="display:block;">
+                        <div class="div-cont" style='width: 670px;border-radius: 20px;'>
+                            <img width="50" height="49" src="img/checkin.png">
+                            <div class="tex">Day Check-In</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row" style="padding:0px;">
+                <div class="col">
+                    <div class="div" ng-click="vibrate();
+                  active_plan(2);" style="display:block;">
+                        <div class="div-cont" style='width: 670px;border-radius: 20px;'>
+                            <a href="#/fmcg/LeaveForm"><img width="50" height="49" src="img/leave.png"></a>
+                            <div class="tex">Leave</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </ion-content>
+    <ion-footer-bar>
+        <marquee direction="left" style="color:red;font-weight:bold;" id="footer">After Adding the New Listed Doctors on web kindly do Master SYNC</marquee>
+
+    </ion-footer-bar>
+</ion-view>

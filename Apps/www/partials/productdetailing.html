@@ -1,0 +1,22 @@
+
+
+<ion-view>  
+        <ion-content>
+          
+              
+               <div class="item" ng-repeat="(i, Prodtv) in productdetailing">
+                   <div class="col"><span style="color:black;font-weight:bold">{{i+1}}</span> {{Prodtv.FileSubject}}
+                       <img src="img/download.png" title="Download" style="height:30px;width:30px;float:right" ng-click="download(Prodtv.FileName)"/>
+                               <img src="img/view.png" title="View" style="height:30px;width:30px;float:right;margin-right:30px;" ng-click="view(Prodtv.FileName,Prodtv.ContentType)"/>
+   
+                   </div>
+              
+                    </div>
+          
+       </ion-content>
+     <!-- <ion-footer-bar class="bar-dark">
+           <button class="button button-assertive buttonClear pull-left" ng-click="vibrate();goBack()">
+               &nbsp;&nbsp;&nbsp;<i class="icon ion-arrow-left-c"></i>&nbsp;&nbsp;&nbsp;
+           </button>
+       </ion-footer-bar>-->
+   </ion-view>

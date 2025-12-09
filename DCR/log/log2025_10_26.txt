@@ -1,0 +1,72 @@
+Log Entry :26 October 2025 07:48:48 SF :MGR3602 Call Date : 03/10/2025 00:00:00 Error on:Msl:1207155
+msg:Error converting data type nvarchar to numeric.
+Data:{"SFCode":"MGR3602","EDate":"10/03/2025","Rem":"","STime":"2025-10-26 07:42:21","CurrDt":"10/26/2025","Wtyp":"537","selHQ":"MR5742","SFTyp":"2","DCRType":"4","ETime":"2025-10-26T02:19:10.709Z","SysIP":"111.92.86.166","ETyp":"Desktop","FWFlg":"F","ETabs":"D,I,C,S,U","HLeave":"","Msl":[{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"hos":{"val":"408795","txt":"M A J HOSPITAL"},"cus":{"val":"1207154","txt":"JAMES SEBASTIN - PHY"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"408796","txt":"M A J HOSPITAL"},"cus":{"val":"1207155","txt":"SALIH - PHY"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":""},"twn":{"val":"","txt":""},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"408786","txt":"GN HOSPITAL"},"cus":{"val":"","txt":""},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}],"Cip":[],"Chm":[{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"376966","txt":"MAJ"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"376963","txt":"IGCO"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}],"Stk":[],"Hos":[],"Udr":[{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"482680","txt":"Athul Francis"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}]}
+NwData:System.Collections.Generic.List`1[Bus_Objects.DCREntry+NewCus]
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:SaveDCRDetTemp(992,21)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:SaveDCRDetTemp(370,21)
+d:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(289,29)
+----------------------------------------------------------------------------------------------------------
+Log Entry :26 October 2025 07:49:11 SF :MGR3602 Call Date : 03/10/2025 00:00:00 Error on:Msl:1207155
+msg:Error converting data type nvarchar to numeric.
+Data:{"SFCode":"MGR3602","EDate":"10/03/2025","Rem":"","STime":"2025-10-26 07:42:21","CurrDt":"10/26/2025","Wtyp":"537","selHQ":"MR5742","SFTyp":"2","DCRType":"4","ETime":"2025-10-26T02:19:34.708Z","SysIP":"111.92.86.166","ETyp":"Desktop","FWFlg":"F","ETabs":"D,I,C,S,U","HLeave":"","Msl":[{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"hos":{"val":"408795","txt":"M A J HOSPITAL"},"cus":{"val":"1207154","txt":"JAMES SEBASTIN - PHY"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"408796","txt":"M A J HOSPITAL"},"cus":{"val":"1207155","txt":"SALIH - PHY"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":""},"twn":{"val":"","txt":""},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"408786","txt":"GN HOSPITAL"},"cus":{"val":"","txt":""},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}],"Cip":[],"Chm":[{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"376966","txt":"MAJ"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"376963","txt":"IGCO"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}],"Stk":[],"Hos":[],"Udr":[{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"482680","txt":"Athul Francis"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}]}
+NwData:System.Collections.Generic.List`1[Bus_Objects.DCREntry+NewCus]
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:SaveDCRDetTemp(992,21)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:SaveDCRDetTemp(370,21)
+d:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(289,29)
+----------------------------------------------------------------------------------------------------------
+Log Entry :26 October 2025 07:49:49 SF :MGR3602 Call Date : 03/10/2025 00:00:00 Error on:Msl:1207155
+msg:Error converting data type nvarchar to numeric.
+Data:{"SFCode":"MGR3602","EDate":"10/03/2025","Rem":"worked at ernakulam","STime":"2025-10-26 07:42:21","CurrDt":"10/26/2025","Wtyp":"537","selHQ":"MR5742","SFTyp":"2","DCRType":"4","ETime":"2025-10-26T02:20:12.291Z","SysIP":"111.92.86.166","ETyp":"Desktop","FWFlg":"F","ETabs":"D,I,C,S,U","HLeave":"","Msl":[{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"hos":{"val":"408795","txt":"M A J HOSPITAL"},"cus":{"val":"1207154","txt":"JAMES SEBASTIN - PHY"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"408796","txt":"M A J HOSPITAL"},"cus":{"val":"1207155","txt":"SALIH - PHY"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":""},"twn":{"val":"","txt":""},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"408786","txt":"GN HOSPITAL"},"cus":{"val":"","txt":""},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}],"Cip":[],"Chm":[{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"376966","txt":"MAJ"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"376963","txt":"IGCO"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}],"Stk":[],"Hos":[],"Udr":[{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"482680","txt":"Athul Francis"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}]}
+NwData:System.Collections.Generic.List`1[Bus_Objects.DCREntry+NewCus]
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:SaveDCRDetTemp(992,21)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:SaveDCRDetTemp(370,21)
+d:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(289,29)
+----------------------------------------------------------------------------------------------------------
+Log Entry :26 October 2025 07:50:14 SF :MGR3602 Call Date : 03/10/2025 00:00:00 Error on:Msl:1207155
+msg:Error converting data type nvarchar to numeric.
+Data:{"SFCode":"MGR3602","EDate":"10/03/2025","Rem":"worked at ernakulam","STime":"2025-10-26 07:42:21","CurrDt":"10/26/2025","Wtyp":"537","selHQ":"MR5742","SFTyp":"2","DCRType":"4","ETime":"2025-10-26T02:20:37.881Z","SysIP":"111.92.86.166","ETyp":"Desktop","FWFlg":"F","ETabs":"D,I,C,S,U","HLeave":"","Msl":[{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"M","txt":"Morning"},"tm":{"val":"","txt":""},"hos":{"val":"408795","txt":"M A J HOSPITAL"},"cus":{"val":"1207154","txt":"JAMES SEBASTIN - PHY"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"408796","txt":"M A J HOSPITAL"},"cus":{"val":"1207155","txt":"SALIH - PHY"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":""},"twn":{"val":"","txt":""},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"408786","txt":"GN HOSPITAL"},"cus":{"val":"","txt":""},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}],"Cip":[],"Chm":[{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"376966","txt":"MAJ"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}},{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"376963","txt":"IGCO"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}],"Stk":[],"Hos":[],"Udr":[{"sf":{"val":"MR5742"},"twn":{"val":109911,"txt":"COCHIN"},"ses":{"val":"","txt":""},"tm":{"val":"","txt":""},"hos":{"val":"","txt":""},"cus":{"val":"482680","txt":"Athul Francis"},"pob":{"val":"","txt":""},"jw":{"val":"MGR3602","txt":"SELF,"},"prd":{"val":"","txt":""},"inp":{"val":"","txt":""},"rem":"","fedbk":{"val":"","txt":""},"go":{"val":"","txt":""}}]}
+NwData:System.Collections.Generic.List`1[Bus_Objects.DCREntry+NewCus]
+:OnError(0,0)
+:OnError(0,0)
+:ThrowExceptionAndWarning(0,0)
+:TryRun(0,0)
+:FinishExecuteReader(0,0)
+:RunExecuteReaderTds(0,0)
+:RunExecuteReader(0,0)
+:InternalExecuteNonQuery(0,0)
+:ExecuteNonQuery(0,0)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DBase_EReport\DB_EReporting.cs:Exec_NonQueryWithParam(305,25)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DBase_EReport\DCREntryDL.cs:SaveDCRDetTemp(992,21)
+D:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\Bus_EReport\DCREntryBL.cs:SaveDCRDetTemp(370,21)
+d:\websites\pmcsoftlimited\sanwfa.info\E-Report_DotNet\DCR\DCR_Entry.aspx.cs:SaveDCR(289,29)
+----------------------------------------------------------------------------------------------------------

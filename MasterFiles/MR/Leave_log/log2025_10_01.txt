@@ -1,0 +1,3 @@
+Log Entry :01 October 2025 12:30:17 SF :MR7360 Leave_Id : 53435
+msg:Transaction (Process ID 76) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------

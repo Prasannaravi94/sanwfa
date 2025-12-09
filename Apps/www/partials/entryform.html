@@ -1,0 +1,128 @@
+<ion-view class="ion-viewport">
+    <ion-content class="screen-parent">
+
+<div class="row1">
+<div ng-if="(view_MR==0&&entryFormMgr==0&&entryFormNeed==0)||(view_MR==1&&entryFormNeed==0)">
+<div ng-hide="UNLNeed"  class = "col col-50 col-offset-2" style="float:left;"> 
+		<div class="div" ng-click="vibrate();goPage(4);">
+			<div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+			<!--<a href="#/fmcg/adduldoctor"><img  width="50" height="49" src="img/undoctor.png">-->
+			<a><img  width="50" height="49" src="img/undoctor.png">
+			<div class="tex">Add {{NLCap}}</div></a>
+
+			</div>
+		</div>
+	</div>
+	</div>
+	<div ng-if="(view_MR==0&&entryFormMgr==0&&entryFormNeed==0)||(view_MR==1&&entryFormNeed==0)">
+	<div class = "col col-50 col-offset-2" ng-hide="ChmNeed" style="float:left;"> 
+		<div class="div" ng-click="vibrate();goPage(2);">
+			<div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+			<!--<a href="#/fmcg/addchemist"><img  width="50" height="49" src="img/chemist.png">-->
+			<a><img  width="50" height="49" src="img/chemist.png">
+			<div class="tex">Add Chemist</div></a>
+
+			</div>
+		</div>
+	</div></div>
+	<div ng-if="cip_need==0"  ng-hide="!view_MR" class = "col col-50 col-offset-2" style="float:left;"> 
+		<div class="div" ng-click="vibrate();">
+			<div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+			
+			<a href="#/fmcg/addCIP"><img  width="50" height="49" src="img/undoctor.png">
+			<div class="tex">Add CIP</div></a>
+
+			</div>
+		</div>
+	</div>
+
+<!--	
+<div  ng-hide="!view_MR" class = "col col-50 col-offset-2" style="float:left;"> 
+		<div class="div" ng-click="vibrate();">
+			<div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+			
+			<a href="#/fmcg/addPatient"><img  width="50" height="49" src="img/undoctor.png">
+			<div class="tex">Add Doctor Referrals</div></a>
+
+			</div>
+		</div>
+	</div>
+<div class = "col col-50 col-offset-2" ng-hide="StkNeed" style="float:left;"> 
+			<div class="div" ng-click="vibrate();goPage(3);">
+				<div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+			
+				<a><img  width="50" height="49" src="img/stockist.png">
+				<div class="tex">Add Stockist</div></a>
+	
+				</div>
+			</div>
+		</div>-->
+	
+	<div class = "col col-50 col-offset-2" ng-hide="!view_MR" ng-if="MCLDet==0" style="float:left;"> 
+		<div class="div" ng-click="vibrate();">
+			<div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+			<a href="#/fmcg/MCL_Details"><img  width="50" height="49" src="img/mcl.png">
+			<div class="tex"> Edit Dr Profile</div></a>
+
+			</div>
+		</div>
+	</div>
+	<div class = "col col-50 col-offset-2" style="float:left;">  
+		<div class="div" ng-click="vibrate();">
+			<div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+			<a href="#/fmcg/LeaveForm"><img  width="50" height="49" src="img/leave_form.png">
+			<div class="tex">Leave Form</div></a>
+
+			</div>
+		</div>
+	</div>
+	
+	<!--<div class = "col col-50 col-offset-2" style="float:left;">  
+		<div class="div" ng-click="vibrate();">
+			<div   class="div-cont" style='width: 670px'>
+			<a href="#/fmcg/RCPA"><i class="icon-new icon-finder" style="font-size:115px"></i>
+			<div class="tex">RCPA Entry</div></a>
+			</div>
+		</div>
+	</div>-->
+
+	<div  class = "col col-50 col-offset-2" style="float:left;" ng-if="RmdrNeed == 0">  
+		<div class="div" ng-click="vibrate();">
+			<div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+			<a href="#/fmcg/RMCL"><img  width="50" height="49" src="img/remain_call.png">
+			<div class="tex">Remainder Call</div></a>
+			</div>
+		</div>
+	</div>
+	
+	<div class = "col col-50 col-offset-2" style="float:left;"> 
+		<div class="div" ng-click="vibrate();">
+			<div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+			<a href="#/fmcg/TourPlanLink"><img  width="50" height="49" src="img/tpentry.png">
+
+			<div class="tex">TP Entry</div></a>
+
+			</div>
+		</div>
+	</div>
+	  <div class = "col col-50 col-offset-2" style="float:left;" ng-if="MsdEntry == 0">  
+		<!--<div class = "col col-50 col-offset-2" style="float:left;" ng-if="MsdEntry == 0">   -->  
+	<!--<div class = "col col-50 col-offset-2" style="float:left;"  > -->
+		<div class="div" ng-click="vibrate();clear_miss();clearItem(25);">
+			<div  class="div-cont" style='width: 670px;border-radius: 20px;'>
+			<a href="#/fmcg/MissedDate"><img  width="50" height="49" src="img/miss_date.png">
+			<div class="tex">Missed Date</div></a>
+			</div>
+		</div>
+	</div> 
+	
+
+</div>
+		
+  
+    </ion-content>
+     <ion-footer-bar >
+        <marquee direction="left" style="color:red;font-weight:bold;" id="footer">{{quote_Text}}</marquee>
+
+   </ion-footer-bar>
+</ion-view>

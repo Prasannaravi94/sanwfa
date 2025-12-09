@@ -1,0 +1,45 @@
+USE [SANCRM_Four]
+GO
+
+/****** Object:  View [dbo].[vwDoctor_DOB_DOW]    Script Date: 2/28/2018 11:34:14 AM ******/
+SET ANSI_NULLS ON
+GO
+
+view for Dob&dbw in sancrm db(san crm 4)
+
+
+
+
+
+
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE VIEW vwDrdobdts
+as 
+(
+		select Doctor_Name+' ('+Town_Name+')' Doctor_Name,Division_Code,sf_code,left(datename(m,listeddr_dob),3)+' '+cast(datepart(dd,listeddr_dob) as varchar(10)) day,'birthday' type,listeddr_dob,cast(cast(year(getdate()) as varchar)+'-'+cast(month(listeddr_dob) as varchar)+'-'+cast(day(listeddr_dob) as varchar) as datetime) as dt from vwDoctor_Master_APP where 
+listeddr_dob<>'1900-01-01 00:00:00.000' AND isdate(cast(year(getdate()) as varchar)+'-'+cast(month(listeddr_dob) as varchar)+'-'+cast(day(listeddr_dob) as varchar))=1
+)
+union 
+(select
+ Doctor_Name+' ('+Town_Name+')',Division_Code,sf_code,left(datename(m,listeddr_dow),3)+' '+cast(datepart(dd,listeddr_dow) as varchar(10)) listeddr_dow,'anniversary' daytype,listeddr_dow,cast(cast(year(getdate()) as varchar)+'-'+cast(month(listeddr_dow) as varchar)+'-'+cast(day(listeddr_dow) as varchar) as datetime) as dt from vwDoctor_Master_APP where 
+listeddr_dow<>'1900-01-01 00:00:00.000' AND isdate(cast(year(getdate()) as varchar)+'-'+cast(month(listeddr_dow) as varchar)+'-'+cast(day(listeddr_dow) as varchar))=1  )
+
+ALTER VIEW [dbo].[vwDoctor_DOB_DOW] 
+As
+select sf_code,Division_Code,Doctor_Name name,day,type,datepart(dd,listeddr_dob) dob_dow,isdate(dt) sdt from 
+vwDrdobdts
+where
+isdate(dt)=0 AND 
+dt between
+cast(convert(varchar,getdate(),101) as datetime)
+and
+  cast(cast(year(dateadd(dd,3,getdate())) as varchar)+'-'+cast(month(dateadd(dd,3,getdate())) as varchar)+'-'+cast(day(dateadd(dd,3,getdate())) as varchar) as datetime);
+
+
+
+GO
+
+

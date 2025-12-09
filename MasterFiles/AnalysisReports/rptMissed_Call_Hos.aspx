@@ -1,0 +1,131 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="rptMissed_Call_Hos.aspx.cs" Inherits="MasterFiles_AnalysisReports_rptMissed_Call_Hos" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+</head>
+     <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
+    <script src="../../JsFiles/jquery-1.10.1.js" type="text/javascript"></script>
+    <script type="text/javascript">
+        function PrintPanel() {
+            var panel = document.getElementById("<%=pnlContents.ClientID %>");
+            var printWindow = window.open('', '', 'height=400,width=800');
+            printWindow.document.write('<html><head>');
+            printWindow.document.write('</head><body >');
+            printWindow.document.write(panel.innerHTML);
+            printWindow.document.write('</body></html>');
+            printWindow.document.close();
+            setTimeout(function () {
+                printWindow.print();
+            }, 500);
+            return false;
+        }
+    </script>
+    <script type = "text/javascript">
+        var popUpObj;
+        debugger
+        function showMissedHos(sfcode, fmon, fyr, cmode, vmode, cnt) {
+            //popUpObj = window.open("MissedCallReport_Level1.aspx?sfcode=" + sfcode + "&cmon=" + cmon + "&cyr=" + cy,
+            popUpObj = window.open("MissedHos_List.aspx?sfcode=" + sfcode + "&FMonth=" + fmon + "&FYear=" + fyr + "&cMode=" + cmode + "&vMode=" + vmode + "&cnt=" + cnt,
+         "_blank",
+ "ModalPopUp," +
+ "0," +
+ "toolbar=no," +
+ "scrollbars=yes," +
+ "location=no," +
+ "statusbar=no," +
+ "menubar=no," +
+ "addressbar=no," +
+ "resizable=yes," +
+ "width=800," +
+ "height=600," +
+ "left = 0," +
+ "top = 0"
+ );
+            popUpObj.focus();
+            //  LoadModalDiv();
+            $(popUpObj.document.body).ready(function () {
+
+                var ImgSrc = "https://s17.postimg.org/his04fcbz/v00106.gif"
+
+
+                $(popUpObj.document.body).append('<div><p style="color:red;">Loading Please Wait ....</p></div><div class="preload"> <img src="' + ImgSrc + '"  style=" width:200px; height: 200px;position: fixed;top: 10%;left: 10%;"  alt="" /></div>');
+
+
+            });
+        }
+
+    </script>
+<body>
+    <form id="form1" runat="server">
+       <div>
+    <br/>
+        <center>
+                    <table width="100%">
+                <tr>
+                    <td width="80%">
+                    </td>
+                    <td align="right">
+                        <table>
+                            <tr>
+                                <td>
+                                    <asp:Button ID="btnPrint" runat="server" Text="Print" Font-Names="Verdana" Font-Size="10px"
+                                        BorderColor="Black" BorderStyle="Solid" BorderWidth="1" Height="25px" Width="60px"
+                                        OnClientClick="return PrintPanel();" />
+                                </td>
+                                <td>
+                                    <asp:Button ID="btnExcel" runat="server" Text="Excel" Font-Names="Verdana" Font-Size="10px"
+                                        BorderColor="Black" BorderStyle="Solid" BorderWidth="1" Height="25px" Width="60px"
+                                         />
+                                </td>
+                              
+                                <td>
+                                    <asp:Button ID="btnClose" runat="server" Text="Close" Font-Names="Verdana" Font-Size="10px"
+                                        BorderColor="Black" BorderStyle="Solid" BorderWidth="1" Height="25px" Width="60px"
+                                        OnClientClick="RefreshParent();" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            </center>
+         <center>
+              <asp:Panel ID="pnlContents" runat="server">
+                    <div align="center">
+                        <asp:Label ID="lblHead" runat="server" Text="Missed Call Report from " Font-Underline="True"
+                            Font-Bold="True" Font-Names="Verdana" Font-Size="11pt"></asp:Label>
+                        <br />
+                        <asp:Label ID="LblForceName" runat="server" Font-Bold="True" Font-Names="Verdana"
+                            Font-Size="9pt"></asp:Label>
+                    </div>
+                    <br />
+                    <br />
+                    <center>
+             <asp:Panel ID="Panel1" runat="server">
+                          <asp:GridView ID="GrdFixation" runat="server" AlternatingRowStyle-CssClass="alt"
+                                        AutoGenerateColumns="true" CssClass="mGrids" EmptyDataText="No Records Found"
+                                        GridLines="Both" HorizontalAlign="Center" BorderWidth="1" OnRowCreated="GrdFixation_RowCreated"
+                                         ShowHeader="False" Width="90%" Font-Names="calibri" OnRowDataBound="GrdFixation_RowDataBound" 
+                                        Font-Size="Small">
+                              <HeaderStyle Font-Bold="False" />
+                                        <PagerStyle CssClass="pgr" />
+                                        <SelectedRowStyle BackColor="BurlyWood"/>
+                                        <AlternatingRowStyle CssClass="alt" />
+                                        <RowStyle HorizontalAlign="left" VerticalAlign="Middle" Font-Size="Small" Font-Names="calibri" />
+                                        <Columns>
+                                        </Columns>
+                                        <EmptyDataRowStyle BackColor="AliceBlue" BorderColor="Black" BorderStyle="Solid"
+                                            BorderWidth="2" Font-Bold="True" ForeColor="Black" Height="5px" HorizontalAlign="Center"
+                                            VerticalAlign="Middle" />
+                              </asp:GridView>
+                 </asp:Panel>
+          </center>
+                </asp:Panel>
+            </center>
+    </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,3 @@
+Log Entry :31 July 2025 10:00:07 SF :MGR2564 Leave_Id : 52270
+msg:Transaction (Process ID 131) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------

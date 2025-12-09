@@ -1,0 +1,8 @@
+Log Entry :30 January 2025 19:16:20 SF :MR6123 Leave_Id : 48232
+msg:Incorrect syntax near 'WEDDING'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------
+Log Entry :30 January 2025 19:19:26 SF :MR6123 Leave_Id : 48232
+msg:Incorrect syntax near 'WEDDING'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

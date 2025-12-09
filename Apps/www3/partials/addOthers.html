@@ -1,0 +1,68 @@
+<ion-view>
+
+    <ion-content>
+        <div class="list list-inset">
+       
+			 <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Institute Name</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="dataIns.ins_name" placeholder="Institute Name">     
+                    </div>
+                </div>
+            </div>
+			 <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Contact Person Name</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="dataIns.ins_person_name" placeholder="Contact Person Name">     
+                    </div>
+                </div>
+            </div>
+			 <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Designation</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="dataIns.ins_designation" placeholder="Designation">     
+                    </div>
+                </div>
+            </div>
+			
+			 <div class="select-component">
+                <div class="label">
+                    <div class="label-text"> Location</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="dataIns.ins_location" placeholder="Location">     
+                    </div>
+                </div>
+            </div>
+			 <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Contact Number</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="dataIns.ins_contact_num" placeholder="Contact Number">     
+                    </div>
+                </div>
+            </div>
+			
+        </div>
+
+    </ion-content>
+
+</ion-view>
+
+<ion-footer-bar class="bar-dark">
+
+    <button class="button buttonClear pull-right" ng-click="vibrate();save()">Save</button>
+</ion-footer-bar>
+

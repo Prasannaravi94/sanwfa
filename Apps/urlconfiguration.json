@@ -1,0 +1,14 @@
+[{
+	"key":"CYT1818",
+	"name":"Cytecare cancer Hospital",
+	"config":{
+		"ip" : "37.61.218.26",
+		"port":"8080",
+		"url":"saneMobileGatewaySQL-Sanwfa-Edetailing-v3.1",
+		"downloadurl":"http://sanwfa.info/Edetailing_files/CYT/download/",
+		"division":"2",
+		"bgimg":"eDetCompImg/DEMO2903BG.png",
+		"logoimg":"eDetCompImg/DEMO2903ICNew.png"
+	}
+	
+}]

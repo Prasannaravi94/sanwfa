@@ -1,0 +1,41 @@
+﻿<ion-view>
+   
+    <ion-content> 
+                <div style="color:red" ng-if="extraDetails.length==0">No Data..</div>
+
+        <div   ng-if="extraDetails.length!==0">
+
+     
+<div ng-repeat="(i,cont) in extraDetails" style="background-color: rgb(241, 241, 241)">
+  <div class="row">
+  <div class="col">
+  {{cont.parameter}}
+  </div>
+
+  <div class="col">
+              <input type="number" class="StyleTextbox"  ng-model="cont.amount" ng-change="calculateTot(this)"/>
+  </div>
+ 
+</div>
+
+</div>
+        <div class="row">
+            <div class="col">
+                
+            </div>
+             <div class="col" style="font-weight:bold">
+                 Total<span style="font-weight:bold;color:green">   {{amttot}}</span>
+            </div>
+           
+        </div>
+           
+        <div class="row">
+            <div class="col col-80"></div>
+            <div>
+      <button class="button button-small button-balanced" ng-click="submit()">Save</button>
+
+            </div>
+        </div>
+        </div>
+        </ion-content>
+    </ion-view>

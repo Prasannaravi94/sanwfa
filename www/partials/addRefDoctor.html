@@ -1,0 +1,62 @@
+<ion-view>
+
+    <ion-content>
+        <div class="list list-inset">
+       
+			 <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Name</div>
+                </div>
+                <div class="select-box">
+		
+		
+                    <div class="input-box" >
+                        <input type="text" class="input-css" ng-model="data.Ref_Doc_Name" placeholder="Enter Name">     
+                    </div></div>
+					
+                </div>
+          
+               <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Hospital Name</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="data.Ref_Hospital_Name" placeholder="Referred Doctor Hospital Name">     
+                    </div>
+                </div>
+            </div>
+       
+		  <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Doctor Town</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="text" class="input-css" ng-model="data.Ref_Doc_Town" placeholder="Patient Town">     
+                    </div>
+                </div>
+            </div>
+          
+            <div class="select-component">
+                <div class="label">
+                    <div class="label-text">Mobile No</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <input type="tel" class="input-css" ng-model="data.Ref_Doc_Mobile_No" placeholder="Enter the Mobile No">     
+                    </div>
+                </div>
+            </div>
+			
+        </div>
+
+    </ion-content>
+
+</ion-view>
+
+<ion-footer-bar class="bar-dark">
+
+    <button class="button buttonClear pull-right" ng-click="vibrate();save()">Save</button>
+</ion-footer-bar>
+

@@ -1,0 +1,458 @@
+﻿<ion-view>
+    <style>
+        html, body, div, span, h1, h2, h3, h4, h5, h6, p, code, small, strike, strong, sub, sup, b, u, i {
+            border: 0;
+            font-size: 100%;
+            font: inherit;
+            vertical-align: baseline;
+            margin: 0;
+            padding: 0;
+        }
+
+        article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {
+            display: block;
+        }
+
+        body {
+            line-height: 1;
+            font: normal 0.9em/1em "Helvetica Neue", Helvetica, Arial, sans-serif;
+        }
+
+        ol, ul {
+            list-style: none;
+        }
+
+        #frame {
+            margin-top: 5%;
+            width: 100%;
+            border: 1px solid #ccc;
+            background: white;
+            padding-bottom: 20px;
+        }
+        .threed
+{
+        box-shadow:
+                1px 1px #53a7ea,
+                2px 2px #53a7ea,
+                3px 3px #53a7ea;
+        -webkit-transform: translateX(-3px);
+        transform: translateX(-3px);
+}
+        #content {
+            font: normal normal 1em/1.5em "Helvetica Neue", Helvetica, Arial, sans-serif;
+       
+        }
+       #div3 {
+        background: linear-gradient(90deg,#f499c1,#77b7f3);
+    height: 250px;
+    text-align: center;
+    width:auto;
+}
+#div {
+    height: 15em;
+    background: linear-gradient(90deg,#f499c1,#77b7f3);
+    position: relative }
+    #div p{
+        margin: 0;
+    font: normal bold 2em/1.8em "Helvetica Neue", Helvetica, Arial, sans-serif;
+     font-size: 1.50em;
+    position: absolute;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    margin-right: -50%;
+    transform: translate(-50%, -50%);
+   /* animation: type 0.25s steps(60, end); 
+ overflow: hidden;*/
+  }
+ /* #div p:nth-child(2){
+  animation: type2 3s steps(60, end);
+}
+
+  #div p:nth-child(3){
+  animation: type3 6s steps(60, end);
+}*/
+#inputs{
+  text-align:  left;
+  overflow: hidden;
+  color:#878181;
+  font-style: italic;
+  white-space: nowrap;
+  width:100%;
+  animation: type 1s steps(60, end); 
+}
+#inputs p:nth-child(2){
+  animation: type2 3s steps(60, end);
+}
+
+  #inputs p:nth-child(3){
+  animation: type3 6s steps(60, end);
+}
+@keyframes type{ 
+  from { width: 0; } 
+} 
+
+@keyframes type2{
+  0%{width: 0;}
+  50%{width: 0;}
+  100%{ width: 100; } 
+} 
+
+@keyframes type3{
+  0%{width: 0;}
+  50%{width: 0;}
+  100%{ width: 100; } 
+}
+h4 {
+    height: inherit;
+    text-align: center;
+    vertical-align: middle;
+    font: normal bold 2em/1.8em "Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin: 0;
+     font-size: 1.50em;
+    display: table-cell;
+}
+h4:after { /* trick to add bottom padding */
+    content: '';
+    display: inline-flex;
+    height: 10px; 
+}
+@media (min-width:1281px) {
+  .medcontent1 {
+    padding-left:20%;
+    padding-right:20%;
+  }
+}
+@media (min-width:600px) {
+  .medcontent1 {
+    padding-left:20%;
+    padding-right:20%;
+  }
+}
+.dot {
+    height: 10px;
+    width: 10px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+}
+      /*  h3 {
+            font: normal bold 2em/1.8em "Helvetica Neue", Helvetica, Arial, sans-serif;
+            text-align: center;
+            font-size: 1.50em;
+            background: linear-gradient(90deg,#f499c1,#77b7f3);
+            padding: 10px ;
+            width: auto;
+            
+        }*/
+
+        h2 {
+            font: italic bold 1.3em/1.2em "Helvetica Neue", Helvetica, Arial, sans-serif;
+           color:#8a6de9;
+        }
+
+        input[type=radio] {
+            margin: 0 10px 5px -22px;
+        }
+
+        label {
+           color:black;
+           margin-top: 10px;
+        }
+
+        #score p {
+            font-size: 0.95em;
+            font-style: italic;
+            color: #ff974e;
+            float: right;
+            margin: 5px 5px 0 0;
+        }
+        #score1:after {
+            content: ".";
+            display: block;
+            clear: both;
+            visibility: hidden;
+            line-height: 0;
+            height: 0;
+        }
+        #score1 p {
+            font-size: 0.95em;
+            font-style: italic;
+            color: #ff974e;
+            float: left;
+            margin: 5px 5px 0 0;
+        }
+        #score:after {
+            content: ".";
+            display: block;
+            clear: both;
+            visibility: hidden;
+            line-height: 0;
+            height: 0;
+        }
+
+        #response {
+            min-height: 70px;
+            margin: 10px;
+        }
+        .myColor{
+            background-color: blue;
+            width:15px;
+            height:15px;
+        }
+        .myColor1{
+            background-color: lightgreen;
+        }
+#showtime
+{
+    font-size: 0.95em;
+            font-style: italic;
+            color: #ff974e;
+            float: right;
+}
+#showques
+{
+    font-size: 0.95em;
+            font-style: italic;
+            color: #ff974e;
+            float: left;
+}
+        #response h3 {
+            font: normal bold 1.2em/1.5em "Helvetica Neue", Helvetica, Arial, sans-serif;
+            margin: 5px 0;
+        }
+        
+        </style>
+     
+    <ion-content style="background-color:white" >
+   <!--<div style="text-align:center">
+    <h2 style="vertical-align:middle;color:blueviolet; font-size: 2em;">{{quiztitle[0]['quiz_title']}}</h2>
+    
+    </div>
+
+        <div ng-if="showFeedback==0">
+            <div id="score"><p><span class="badge badge-assertive">{{showseconds}} </span></p></div>
+           
+            <br/>
+            <div style="margin-top:15%;" >
+                <div>
+                	<h2 style="color:blue;text-align: center;font-weight: bold;font-style: italic">{{corrAnswers}}
+                   </h2></div>
+                   <div>
+                        <img width="50" height="49" style="display: block; margin-left: auto;margin-right: auto;" ng-if="ansPercentage>70&&ansPercentage<90" src="img/goodsmiley.jpg">
+                        <img width="50" height="49" style="display: block; margin-left: auto;margin-right: auto;" ng-if="ansPercentage<50" src="img/sad.jpg">
+
+                   <img width="50" height="49" style="display: block; margin-left: auto;margin-right: auto;" ng-if="ansPercentage>50&&ansPercentage<70" src="img/normalsmiley.png">
+                   <img width="50" height="49" style="display: block; margin-left: auto;margin-right: auto;" ng-if="ansPercentage>90" src="img/vrygoodsmiley.png">
+                </div>
+                    </div>
+          
+                    <div style="margin-top:25%;">
+                            <marquee direction="left" style="color:green;font-weight:bold;font-size:large;height: 100px" id="footer" >Thank You for accepting the challenge</marquee>
+
+                    </div>
+                    <br/>
+                   </div>--> 
+            <div id="frame">
+                    <div ng-if="select_ma==0">
+                            <ion-header-bar class="bar bar-assertive item-input-inset">
+         
+                             <label class="item-input-wrapper">
+                                 <i class="icon ion-ios7-search placeholder-icon"></i>
+                                 <input type="search" placeholder="Search {{searchName}}" id="tSearch" ng-model="searchText">
+                             </label>
+                 
+                                   </ion-header-bar>
+                                <div  ng-if="searchText==''">Please search {{searchName}} / Territory </div>
+                           <ion-item  ng-repeat="item in Answers_Json | filter:searchText track by $index"  ng-if="searchText!=''" style="padding-top:0px;padding-bottom:0px;margin-left:0px;padding-left:0px">
+                           <div class="row"  style="padding-left:0px">
+                               <div class="col col-70" style="padding-left:0px" >
+                            <ion-checkbox  ng-model="item.checked" ng-checked="item.checked" ng-click="vibrate();setSelProduct(item);" style="border:none;padding-top:8px;padding-bottom:8px;margin-left:0px;">
+                                         <div>{{item.Input_Text}}
+                                         </div>
+                                     </ion-checkbox></div>
+                             
+                          
+                               
+                              
+                           </div>
+                                
+                               </ion-item></div>
+                               <div ng-if="childQuestionnairePage==0">
+                                    <div  id="content" class="medcontent">
+                                            <div ng-repeat="question in childQuestionnaires">
+                                                 <!-- <ion-scroll direction="y">-->  
+                    
+                                               <div id="div">
+                                                    <p style="color:white;"  ng-style="CustomStyle">
+                                                            {{question.Question_Text}}
+                                                    </p>
+                                            </div>
+                                            <div class = "list" ng-if="question.Answers_Json.length==0&&question.ans_typ!='ma'" >
+                                                    <input  type="number" ng-if="question.ans_typ!='ma'&&question.Answer_Type_SName=='EN'" ng-model="question.Answers" placeholder="Enter Answer"/>
+                                                    <input  type="text" ng-if="question.ans_typ!='ma'&&question.Answer_Type_SName!='EN'" ng-model="question.Answers" placeholder="Enter Answer"/>
+
+                                            </div> 
+                                            <div class = "list" ng-if="question.ans_typ=='ma'" >
+                                                    <button ng-if="question.ans_typ=='ma'" style="width:100%;padding:5%" ng-click="getVal(question)">Select {{question.Answers}}</button>
+                    
+                                            </div> 
+                    
+                                            
+                                            <div class = "list" ng-if="question.Answers_Json.length!=0&&question.ans_typ=='ma'">
+                                                    <label class = "item item-radio"  ng-repeat="option in question.Answers_Json" >
+                    
+                                                       <div class = "item-content item-text-wrap" style="color:#878181;font-style: italic;">
+                                                           <p id="inputs" >{{option.Input_Text}}</p> 
+                                                       </div>
+                                                    </label>
+                                                 
+                                                    
+                                                   
+                                                 </div>
+                    
+                                                            <div class = "list" ng-if="question.Answers_Json.length!=0&&question.ans_typ!='ma'">
+                                                                    <label class = "item item-radio"  ng-repeat="option in question.Answers_Json" >
+                                                                       <input type = "radio" name = "{{question.Question_Id}}"  ng-model="option.selected" ng-if="question.ans_typ=='s'" ng-change="onSelect(question, option);"/>
+                                                                       <input type = "checkbox" name = "{{question.Question_Id}}"  ng-model="option.selected" ng-if="question.ans_typ=='o'" ng-change="onSelect(question, option);" />
+                    
+                                                                       <div class = "item-content item-text-wrap" style="color:#878181;font-style: italic;">
+                                                                           <p id="inputs" >{{option.Input_Text}}</p> 
+                                                                       </div>
+                                                                       <i class = "radio-icon ion-checkmark" style="color:green" ></i>
+                                                                    </label>
+                                                                 
+                                                                    
+                                                                   
+                                                                 </div>
+                    
+                                            </div>
+                                          </div>
+                               </div>
+                               <div ng-if="select_ma!=0&&childQuestionnairePage==1">
+                    <div class="row medcontent">
+                       
+                        <div class="col">
+                                <div id="showques"><p>{{currentPage}}/{{totalItems}}</p></div>
+
+                        </div>
+                        <div class="col">
+                          <button class="button button-small  button-royal"  style="float: right;text-align: center;width:100px" ng-click="goBack();">back</button>
+                          <div id="showtime"><p>{{showtime}}</p></div>
+
+                        </div>
+                    </div>
+                    <br/>
+                    <div  class="row" >
+                        <p ng-repeat="(k, question) in questionnaires"  style="padding-left:5px">
+                                <span class="dot" ng-class="{myColor:currentPage ==  k+1,myColor1:(k<selectedPage&&currentPage !=  k+1)}"  ng-click="func(k+1)"></span>
+
+                        </p>
+                          </div>
+                        
+                    <div  id="content" class="medcontent">
+                        <div ng-repeat="question in filteredQuestions">
+                             <!-- <ion-scroll direction="y">-->  
+
+                           <div id="div">
+                                <p style="color:white;"  ng-style="CustomStyle">
+                                        {{question.Question_Text}}
+                                </p>
+                        </div>
+                        <div class = "list" ng-if="question.Answers_Json.length==0&&question.ans_typ!='ma'" >
+                                <input  type="number" ng-if="question.ans_typ!='ma'&&question.Answer_Type_SName=='EN'" ng-model="question.Answers" placeholder="Enter Answer"/>
+                                <input  type="text" ng-if="question.ans_typ!='ma'&&question.Answer_Type_SName!='EN'" ng-model="question.Answers" placeholder="Enter Answer"/>
+
+                        </div> 
+                        <div class = "list" ng-if="question.ans_typ=='ma'" >
+                                <button ng-if="question.ans_typ=='ma'" style="width:100%;padding:5%" ng-click="getVal(question)">Select {{question.Answers}}</button>
+
+                        </div> 
+
+                        
+                        <div class = "list" ng-if="question.Answers_Json.length!=0&&question.ans_typ=='ma'">
+                                <label class = "item item-radio"  ng-repeat="option in question.Answers_Json" >
+
+                                   <div class = "item-content item-text-wrap" style="color:#878181;font-style: italic;">
+                                       <p id="inputs" >{{option.Input_Text}}</p> 
+                                   </div>
+                                </label>
+                             
+                                
+                               
+                             </div>
+
+                                        <div class = "list" ng-if="question.Answers_Json.length!=0&&question.ans_typ!='ma'">
+                                                <label class = "item item-radio"  ng-repeat="option in question.Answers_Json" >
+                                                   <input type = "radio" name = "{{question.Question_Id}}"  ng-model="option.selected" ng-if="question.ans_typ=='s'" ng-change="onSelect(question, option);"/>
+                                                   <input type = "checkbox" name = "{{question.Question_Id}}"  ng-model="option.selected" ng-if="question.ans_typ=='o'" ng-change="onSelect(question, option);" />
+
+                                                   <div class = "item-content item-text-wrap" style="color:#878181;font-style: italic;">
+                                                       <p id="inputs" >{{option.Input_Text}}</p> 
+                                                   </div>
+                                                   <i class = "radio-icon ion-checkmark" style="color:green" ></i>
+                                                </label>
+                                             
+                                                
+                                               
+                                             </div>
+
+                        </div>
+                      </div>
+                        
+                    </div>
+          
+
+                          </div>
+                </div>
+    
+         
+    </ion-content>
+    <ion-footer-bar ng-if="select_ma!=0&&childQuestionnairePage==1" class="medcontent" style="background:linear-gradient(90deg,rgb(247, 247, 247),rgb(247, 247, 247));">
+        
+            <div class="row" style="padding:0%;">
+                <div class="col" style="padding:0%">
+                        <button class="button button-small button-royal" style="float:left;text-align: center;width:100px"  ng-show="config.allowBack" ng-click="goTo(currentPage - 1,'viaprev');">Prev</button>
+
+                </div>
+               
+                    <div class="col" style="padding:0%">
+                            <button class="button button-small button-balanced" style="text-align: center;width:100%" ng-if="submitBut==0" ng-click="submit();">Submit</button>
+    
+                            
+                        </div>
+                    <div class="col" style="padding:0%">
+                        <button class="button button-small  button-royal"  style="float: right;text-align: center;width:100px" ng-if="questionnaires.length!=currentPage" ng-click="goTo(currentPage + 1,'vianext');">Next</button>
+
+                    </div>
+            </div>
+
+
+
+   
+             </ion-footer-bar>
+             <ion-footer-bar ng-if="select_ma==0||childQuestionnairePage==0" class="medcontent" style="background:linear-gradient(90deg,rgb(247, 247, 247),rgb(247, 247, 247));">
+        
+                    <div class="row" style="padding:0%;">
+                       
+                       
+                            <div class="col" style="padding:0%" ng-if="select_ma==0">
+                                    <button class="button button-small button-balanced" style="text-align: center;width:100%" ng-click="selectedAns();">Ok</button>
+            
+                                    
+                                </div>
+                                <div class="col" style="padding:0%" ng-if="childQuestionnairePage==0">
+                                        <button class="button button-small button-balanced" style="text-align: center;width:100%" ng-click="selectedChild();">Ok</button>
+                
+                                        
+                                    </div>
+                          
+                    </div>
+        
+        
+        
+           
+                     </ion-footer-bar>
+                     
+</ion-view>
+

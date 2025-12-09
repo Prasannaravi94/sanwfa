@@ -1,0 +1,559 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Coaching_Format_Entry_Updated.aspx.cs" Inherits="MasterFiles_Options_Coaching_Format_Entry_Updated" EnableEventValidation="false" EnableViewState="true"%>
+<%@ Register Src="~/UserControl/MGR_TP_Menu.ascx" TagName="Menu" TagPrefix="ucl" %>
+<%@ Register Src="~/UserControl/MenuUserControl.ascx" TagName="menu1" TagPrefix="ucl" %>
+<%@ Register Src="~/UserControl/MGR_TP_Menu.ascx" TagName="Menu1" TagPrefix="ucl1" %>
+<%@ Register Src="~/UserControl/MR_Menu.ascx" TagName="Menu2" TagPrefix="ucl2" %>
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="asp" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Coaching Format</title>
+        <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="shortcut icon" type="image/png" href="../../../assets/images/logo.png" />
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="~/assets/css/font-awesome.min.css" />
+   <%-- <link rel="stylesheet" href="~/assets/css/nice-select.css" />--%>
+    <link rel="stylesheet" href="~/assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/assets/css/style.css" />
+    <link rel="stylesheet" href="~/assets/css/responsive.css" />
+
+    <script src="../../assets/js/jQuery.min.js"></script>
+    <script src="../../assets/js/popper.min.js"></script>
+    <script src="../../assets/js/bootstrap.min.js"></script>
+   <%-- <script src="../../assets/js/jquery.nice-select.min.js"></script>--%>
+    <script src="../../assets/js/main.js"></script>
+
+
+
+
+
+    <script src="../../JsFiles/CommonValidation.js" type="text/javascript"></script>
+    <link type="text/css" rel="stylesheet" href="../../css/style.css" />
+    <%--    <link type="text/css" rel="stylesheet" href="../../css/Grid.css" />--%>
+    <script type="text/javascript" src="../../JsFiles/jquery-1.10.1.js"></script>
+    <style type="text/css">
+        .auto-style1 {
+            width: 365px;
+        }
+
+        .vertical {
+            writing-mode: bt-lr;
+            -webkit-transform: rotate(270deg);
+            -moz-transform: rotate(270deg);
+            -o-transform: rotate(270deg);
+            -ms-transform: rotate(270deg);
+            transform: rotate(270deg);
+            white-space: nowrap;
+            display: block;
+            bottom: 0;
+            width: 45px;
+        }
+
+        .auto-style2 {
+            width: 801px;
+        }
+
+        .auto-style3 {
+            height: 30px;
+            width: 297px;
+        }
+
+        .auto-style4 {
+            width: 297px;
+        }
+
+        .auto-style5 {
+            height: 152px;
+            width: 900px;
+        }
+
+        .auto-style7 {
+            width: 69px;
+        }
+
+        .auto-style10 {
+            height: 29px;
+            width: 69px;
+        }
+
+        #add_family_det {
+            height: 17px;
+        }
+
+        .auto-style11 {
+            width: 28px;
+        }
+
+        .auto-style12 {
+            width: 100px;
+        }
+
+        .auto-style13 {
+            width: 90px;
+        }
+
+        .auto-style14 {
+            width: 40px;
+        }
+
+        .auto-style15 {
+            width: 150px;
+        }
+
+        .auto-style17 {
+            width: 472px;
+        }
+
+        .auto-style18 {
+            width: 472px;
+            height: 30px;
+        }
+
+        .auto-style6 {
+            width: 33px;
+            height: 112px;
+        }
+    </style>
+    <script src="https://ajax.aspnetcdn.com/ajax/jQuery/jquery-1.7.js" type="text/javascript"></script>
+    <script src="https://ajax.aspnetcdn.com/ajax/jquery.ui/1.8.16/jquery-ui.js" type="text/javascript"></script>
+    <link href="https://ajax.aspnetcdn.com/ajax/jquery.ui/1.8.16/themes/humanity/jquery-ui.css"
+        rel="stylesheet" type="text/css" />
+    <script type="text/javascript">
+
+        var j = jQuery.noConflict();
+        j(document).ready(function () {
+            j('.DOBDate').datepicker
+                ({
+                    changeMonth: true,
+                    changeYear: true,
+                    yearRange: '1930:' + new Date().getFullYear().toString(),
+                    //                yearRange: "2010:2017",
+                    dateFormat: 'dd/mm/yy'
+                });
+        });
+
+    </script>
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
+    <script type="text/javascript">
+        function ShowProgress() {
+            setTimeout(function () {
+                var modal = $('<div />');
+                modal.addClass("modal");
+                $('body').append(modal);
+                var loading = $(".loading");
+                loading.show();
+                var top = Math.max($(window).height() / 2 - loading[0].offsetHeight / 2, 0);
+                var left = Math.max($(window).width() / 2 - loading[0].offsetWidth / 2, 0);
+                loading.css({ top: top, left: left });
+            }, 200);
+        }
+        $('form').live("submit", function () {
+            ShowProgress();
+        });
+
+
+
+    </script>
+    <script type="text/javascript" src="../../JsFiles/CommonValidation.js"></script>
+    <script type="text/javascript" src="../../JsFiles/jquery-1.10.1.js"></script>
+    <%--   <link type="text/css" rel="stylesheet" href="../../css/style.css" />
+    <link href="../../css/stylesheet.css" rel="stylesheet" type="text/css" />--%>
+
+    <style>
+        .display-table .table tr:nth-child(2) td:first-child {
+            background-color: white;
+            color: #636d73;
+        }
+
+        .display-table .table tr:nth-child(2) td:first-child {
+            background-color: #e6ccff;
+            font-size: 14px;
+        }
+
+        .display-table .table tr:nth-child(4) td:first-child {
+            background-color: #FFE5CC;
+            font-size: 14px;
+        }
+
+        .display-table .table tr:nth-child(12) td:first-child {
+            background-color: #c2c2f0;
+            font-size: 14px;
+        }
+
+        .display-table .table tr td label {
+            vertical-align: middle;
+        }
+
+        .display-table .table tr td:first-child {
+            border-left: 1px solid #DCE2E8;
+            border-top: 1px solid #DCE2E8;
+            background-color: white;
+            text-align: left;
+        }
+
+        .display-table {
+            text-transform: none;
+            vertical-align: middle;
+        }
+
+        .table .input {
+            height: 100px;        
+        }
+       
+      /*  #DPlan .input
+        {
+            width:70%
+        }*/
+
+        .display-table .table th, .display-table .table tr td, #DPlan tr td:nth-child(4),  #formstyle tr td {
+            vertical-align: middle;
+        }
+
+        #DPlan tr td {
+            vertical-align: bottom;
+        }
+
+      /* .nice-select {
+            line-height: 25px;
+            height: 30px;
+        }
+         .current {
+            font-size: 8pt;
+        }
+        .nice-select .list {
+            max-height:200px;
+        }*/
+
+        .table-responsive {
+            scrollbar-width:thin;
+        }
+    </style>
+    <script type="text/javascript">
+               function rbSelectedValue() {
+                    var ddlskills1 = document.getElementById('<%=ddlskills1.ClientID%>').value;
+                    var ddlskills2 = document.getElementById('<%=ddlskills2.ClientID%>').value;
+                    var ddlskills3 = document.getElementById('<%=ddlskills3.ClientID%>').value;
+                    var ddlskills4 = document.getElementById('<%=ddlskills4.ClientID%>').value;
+                    var ddlskills5 = document.getElementById('<%=ddlskills5.ClientID%>').value;
+                    return true;
+                }
+            </script>
+   <script type="text/javascript">
+                function gobutton() {
+
+                    var setup = $('#<%=ddlFieldForce.ClientID%> :selected').text();
+                    if (setup == "---Select the FieldForce---") { alert("Select the FieldForce Name."); $('#ddlFieldForce').focus(); return false; }
+                    var month = $('#<%=ddlmonth.ClientID%> :selected').text();
+                    if (month == "......Select Month....") { alert("Select the Month."); $('#ddlMonth').focus(); return false; }
+                    var year = $('#<%=ddlyear.ClientID%> :selected').text();
+        if (year == "--Select--") { alert("Select the Year."); $('#ddlyear').focus(); return false; }
+
+       // if ($("#txtTerritory").val() == "----Select----") { alert("Select the AreaWorked."); $('#txtTerritory').focus(); return false; }
+        if ($("#txt_date").val() == "") { alert("Enter From Date."); $('#txt_date').focus(); return false; }
+        if ($("#txt_Todate").val() == "") { alert("Enter To Date."); $('#txt_Todate').focus(); return false; }
+
+        var txt_date = document.getElementById("txt_date").value;
+        var txt_Todate = document.getElementById("txt_date").value;
+        if (setup == "---Select the FieldForce---" || month == "---Select---" || year == "--Select--" || txt_date == " " || txt_Todate == " ") {
+            OnClientClick = "return false;"
+        }
+        else
+            OnClientClick = "return true;"
+    };
+            </script>
+</head>
+<body>
+     <form id="form2" runat="server">
+        <%--<div>--%>
+
+    
+            <div id="Divid" runat="server">
+            </div>
+            <asp:ToolkitScriptManager ID="ToolkitScriptManager1" runat="server">
+            </asp:ToolkitScriptManager>
+            <br />
+            <br />
+            <center>           
+             <table>
+                    <tr class="iFrameCtrl"> 
+                    <td>
+                    <tr>
+                        <td align="left" class="stylespc">
+                            <asp:Label ID="lblDivision" runat="server" Visible="false" Text="Division Name " SkinID="lblMand"></asp:Label>
+                        </td>
+                        <td align="left" class="stylespc">
+                            <asp:DropDownList ID="ddlDivision" runat="server" SkinID="ddlRequired" Visible="false" AutoPostBack="true">  <%--OnSelectedIndexChanged="ddldivision_OnSelectedIndexChanged"--%>
+                            </asp:DropDownList>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="left" class="stylespc">
+                            <asp:Label ID="lblFieldForceName" runat="server" Text="FieldForce Name " SkinID="lblMand"></asp:Label>
+                        </td>
+                        <td>
+                            <asp:DropDownList ID="ddlFieldForce" runat="server" Width="300px" SkinID="ddlRequired">
+                            </asp:DropDownList>
+                            <asp:DropDownList ID="ddlSF" runat="server" Visible="false" SkinID="ddlRequired">
+                            </asp:DropDownList>
+                        </td>
+                    </tr>
+                     <tr>
+                         <td align="left" class="stylespc">
+                             <asp:Label ID="lblmonth" runat="server" Text="Month" SkinID="lblMand"></asp:Label>
+                         </td>
+                         <td align="left" class="stylespc">                       
+                                 <asp:DropDownList ID="ddlmonth" runat="server" SkinId="ddlRequired" TabIndex="14">
+                                 <asp:ListItem Value='' Text="......Select Month...."></asp:ListItem>
+                                 <asp:ListItem Value="1" Text="January"></asp:ListItem>
+                                 <asp:ListItem Value="2" Text="February"></asp:ListItem>
+                                 <asp:ListItem Value="3" Text="March"></asp:ListItem>
+                                 <asp:ListItem Value="4" Text="April"></asp:ListItem>
+                                 <asp:ListItem Value="5" Text="may"></asp:ListItem>
+                                 <asp:ListItem Value="6" Text="June"></asp:ListItem>
+                                 <asp:ListItem Value="7" Text="July"></asp:ListItem>
+                                 <asp:ListItem Value="8" Text="August"></asp:ListItem>
+                                 <asp:ListItem Value="9" Text="September"></asp:ListItem>
+                                 <asp:ListItem Value="10" Text="October"></asp:ListItem>
+                                 <asp:ListItem Value="11" Text="November"></asp:ListItem>
+                                 <asp:ListItem Value="12" Text="December"></asp:ListItem>
+                            </asp:DropDownList>
+                             </td>
+                         </tr>
+                     <td align="left" class="stylespc">
+                            <asp:Label ID="lblyear" runat="server" Text="Year" SkinID="lblMand"></asp:Label>
+                              </td>
+                                 <td align="left" class="stylespc">
+                     <asp:DropDownList ID="ddlyear" runat="server"  SkinID="ddlRequired" TabIndex="15">
+                     </asp:DropDownList></td>
+                    <tr>
+                         <td align="left" class="stylespc">
+                            <asp:Label ID="lbl_to_date" runat="server" Text="Date" SkinID="lblMand"></asp:Label>
+                             </td>
+                            &nbsp;&nbsp;
+                     <td>
+                    <asp:TextBox ID="txt_date" runat="server" SkinID="TxtBxNumOnly" Width="65px" Height="22px" MaxLength="10"
+                        CssClass="DOBDate" onfocus="this.style.backgroundColor='#E0EE9D'" onblur="this.style.backgroundColor='White'"
+                        onkeypress="CheckNumeric(event);" TabIndex="8"></asp:TextBox>
+                        </td>
+                        </tr>
+                    <td>
+                            <asp:Button ID="btn_go" runat="server" Text="Go" onclick="btn_go_Click" onclientclick="javascript: return gobutton();" CssClass="savebutton" Height="22px" Width="40px" />
+                    </td>
+                  </tr>
+                </table>
+                <center>
+                    <table id="tablenorec" runat="server" visible="false">
+                        <tr>
+                            <td>
+                                <asp:Label ID="lblnorec" runat="server" Text="" ForeColor="Red" Font-Bold="true" Font-Size="20px"></asp:Label>
+                            </td>
+                        </tr>
+                    </table>
+                </center>
+                <br />
+                    
+
+                 <div class="display-table clearfix">
+                                <div class="table-responsive" id="table2" visible="false" runat="server" align="center">
+                                                                        
+                <table  class="table" style="width:90%;background-color:#808080">
+                    <tr style="background-color:LightBlue" >
+                        <th style="background-color:LightBlue"> <asp:Label runat="server" ID="Label35" Text="Skills"   Font-Bold="true"></asp:Label></th>
+                        <th style="background-color:lightblue"><asp:Label runat="server" ID="label25" Text="Score= 0" Font-Bold="true"></asp:Label></th>
+                        <th style="background-color:lightblue"><asp:Label runat="server" ID="label26" Text="Score= 1" Font-Bold="true"></asp:Label></th>
+                        <th style="background-color:lightblue"><asp:Label runat="server" ID="label27" Text="Score= 2" Font-Bold="true"></asp:Label></th>
+                         <th style="background-color:LightBlue"><asp:Label runat="server" ID="Label37" Text="Observation/Score"  SkinID="ddlRequired" Font-Bold="true"></asp:Label> </th>
+                        <th style="background-color:LightBlue"><asp:Label runat="server" ID="Label17" Text="ReMarks"  SkinID="ddlRequired" Font-Bold="true"></asp:Label> </th>
+                        
+                    </tr>
+                    <asp:HiddenField runat="server" ID="HiddenField1" />
+                        <td style="background-color:#e6ccff">
+                              <asp:Label runat="server" ID="Label33" Text="RCPA" Font-Bold="true"></asp:Label>
+                            </td>
+                    <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label29" Text="Ask about only UNS products"></asp:Label>
+                    </td>
+                    <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label30" Text="Ask about atleast 3 UNS products as well as competition"></asp:Label>
+                    </td>
+                    <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label31" Text="Takes and captures details  about at least 3 UNS product in respect with competition and quantification"></asp:Label>
+                    </td>
+                         <td style="background-color:#e6ccff">                       
+                       <asp:DropDownList ID="ddlskills1" Width="60px" runat="server" SkinID="ddlRequired">
+                           <asp:ListItem Value="" Text="--Select--"></asp:ListItem>
+                        <asp:ListItem Value="0" Text="0&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                        <asp:ListItem Value="1" Text="1&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                        <asp:ListItem Value="2" Text="2&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                           </asp:DropDownList>
+                            </td> 
+                        <td style="background-color:#e6ccff"> <textarea id="txtskills1" class="input" runat="server" cols="50" rows="5" onkeypress="AlphaNumeric_NoSpecialChars(event);"></textarea>
+                        </td>
+                    <tr>
+                         <td style="background-color:#e6ccff" >
+                              <asp:Label runat="server" ID="Label3" Text="Product promotogram" Font-Bold="true"></asp:Label>
+                            </td>
+                        <td style="background-color:#e6ccff"> 
+                        <asp:Label runat="server" ID="Label1"   Text="Doesn’t follow"></asp:Label>
+                        </td>
+                         <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label34" Text="Follow Partially"></asp:Label>
+                    </td>
+                    <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label38" Text="Follows as per plan done with ABM P1, P2, P3"></asp:Label>
+                    </td>
+                        <td style="background-color:#e6ccff">
+                         <asp:DropDownList ID="ddlskills2" Width="60px" runat="server" SkinID="ddlRequired" >
+                               <asp:ListItem Value="" Text="--Select--"></asp:ListItem>
+                        <asp:ListItem Value="0" Text="0&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                        <asp:ListItem Value="1" Text="1&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                        <asp:ListItem Value="2" Text="2&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                    </asp:DropDownList>
+                        </td>
+                        <td style="background-color:#e6ccff"> <textarea id="txtskills2" class="input" runat="server" cols="50" rows="5" onkeypress="AlphaNumeric_NoSpecialChars(event);"></textarea>
+                        </td>
+                    </tr>
+                        <asp:HiddenField runat="server" ID="HiddenField2" />
+                     <tr>
+                         <td style="background-color:#e6ccff" >
+                            <asp:Label runat="server" ID="Label2" Text="Call opening" Font-Bold="true"></asp:Label>
+                            </td>
+                        <td style="background-color:#e6ccff"> 
+                        <asp:Label runat="server" ID="Label10"   Text="Doesn’t introduce"></asp:Label>
+                        </td>
+                        <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label11" Text="Introduces UNS and Self"></asp:Label>
+                    </td>
+                    <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label12" Text="Introduces UNS  and self,  and relates to call objective"></asp:Label>
+                    </td>
+                        <td style="background-color:#e6ccff">
+                         <asp:DropDownList ID="ddlskills3" Width="60px" runat="server" SkinID="ddlRequired" >     
+                               <asp:ListItem Value="" Text="--Select--"></asp:ListItem>
+                        <asp:ListItem Value="0" Text="0&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                        <asp:ListItem Value="1" Text="1&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                        <asp:ListItem Value="2" Text="2&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                    </asp:DropDownList>
+                        </td>
+                         <td style="background-color:#e6ccff"> <textarea id="txtskills3" class="input" runat="server" cols="50" rows="5" onkeypress="AlphaNumeric_NoSpecialChars(event);"></textarea>
+                        </td>
+                    </tr>
+                        <asp:HiddenField runat="server" ID="HiddenField3" />
+
+                     <tr>
+                         <td style="background-color:#e6ccff" >
+                            <asp:Label runat="server" ID="Label13" Text="CALL OBJECTIVE" Font-Bold="true"></asp:Label>
+                            </td>
+                        <td style="background-color:#e6ccff"> 
+                        <asp:Label runat="server" ID="Label14"   Text="Call objective not relating to RCPA"></asp:Label>
+                        </td>
+                        <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label15" Text="Call objective done relating to RCPA but not implemented in clinic"></asp:Label>
+                    </td>
+                    <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label16" Text="Call objective done relating to RCPA and implemented in clinic"></asp:Label>
+                    </td>
+                        <td style="background-color:#e6ccff">
+                         <asp:DropDownList ID="ddlskills7" Width="60px" runat="server" SkinID="ddlRequired" >     
+                               <asp:ListItem Value="" Text="--Select--"></asp:ListItem>
+                        <asp:ListItem Value="0" Text="0&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                        <asp:ListItem Value="1" Text="1&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                        <asp:ListItem Value="2" Text="2&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                    </asp:DropDownList>
+                        </td>
+                         <td style="background-color:#e6ccff"> <textarea id="txtskills7" class="input" runat="server" cols="50" rows="5" onkeypress="AlphaNumeric_NoSpecialChars(event);"></textarea>
+                        </td>
+                    </tr>
+                        <asp:HiddenField runat="server" ID="HiddenField7" />
+
+
+
+
+                     <tr>
+                         <td style="background-color:#e6ccff" >
+                              <asp:Label runat="server" ID="Label4" Text="Probing" Font-Bold="true"></asp:Label>
+                            </td>
+                        <td style="background-color:#e6ccff"> 
+                        <asp:Label runat="server" ID="Label5"   Text="Doesn’t ask relevant question to understand the issue of not getting support"></asp:Label>
+                        </td>
+                         <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label42" Text="Ask relevant question on product and patient type to understand the issue of not getting support but doesn't address it"></asp:Label>
+                    </td>
+                    <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label43" Text="Ask relevant question on productand patient type to understand the issue of not getting support and address it adequetly"></asp:Label>
+                    </td>
+                        <td style="background-color:#e6ccff">
+                         <asp:DropDownList ID="ddlskills4" Width="60px" runat="server" SkinID="ddlRequired" >  
+                               <asp:ListItem Value="" Text="--Select--"></asp:ListItem>
+                        <asp:ListItem Value="0" Text="0&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                        <asp:ListItem Value="1" Text="1&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                        <asp:ListItem Value="2" Text="2&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                    </asp:DropDownList>
+                        </td>
+                         <td style="background-color:#e6ccff"> <textarea id="txtskills4" class="input" runat="server" cols="50" rows="5" onkeypress="AlphaNumeric_NoSpecialChars(event);"></textarea>
+                        </td>
+                    </tr>
+                        <asp:HiddenField runat="server" ID="HiddenField4" />
+                     <tr>
+                         <td style="background-color:#e6ccff" >
+                            <asp:Label runat="server" ID="Label6" Text="Demonstration" Font-Bold="true"></asp:Label>
+                            </td>
+                        <td style="background-color:#e6ccff"> 
+                        <asp:Label runat="server" ID="Label7"   Text="Doesn’t deliver any message, only reminds the products"></asp:Label>
+                        </td>
+                         <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label47" Text="Deliver 1 or 2 relevant key message"></asp:Label>
+                    </td>
+                    <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label48" Text="Deliver 3 key messages"></asp:Label>
+                    </td>
+                        <td style="background-color:#e6ccff">
+                         <asp:DropDownList ID="ddlskills5" Width="60px" runat="server" SkinID="ddlRequired" > 
+                        <asp:ListItem Value="" Text="--Select--"></asp:ListItem>    
+                        <asp:ListItem Value="0" Text="0&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                        <asp:ListItem Value="1" Text="1&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                        <asp:ListItem Value="2" Text="2&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                    </asp:DropDownList>
+                        </td>
+                         <td style="background-color:#e6ccff"> <textarea id="txtskills5" class="input" runat="server" cols="50" rows="5" onkeypress="AlphaNumeric_NoSpecialChars(event);"></textarea>
+                        </td>
+                    </tr>
+                        <asp:HiddenField runat="server" ID="HiddenField5" />
+                    <tr>
+                         <td style="background-color:#e6ccff" >
+                            <asp:Label runat="server" ID="Label8" Text="Call Closing" Font-Bold="true"></asp:Label>
+                            </td>
+                        <td style="background-color:#e6ccff"> 
+                        <asp:Label runat="server" ID="Label9"   Text="Doesn’t quantify support required"></asp:Label>
+                        </td>
+                        <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label52" Text="Quantifies support required"></asp:Label>
+                    </td>
+                    <td style="background-color:#e6ccff">
+                        <asp:Label runat="server" ID="Label53" Text="Quantifies support required in the patient subgroup"></asp:Label>
+                    </td>
+                        <td style="background-color:#e6ccff">
+                         <asp:DropDownList ID="ddlskills6" Width="60px" runat="server" SkinID="ddlRequired" >     
+                               <asp:ListItem Value="" Text="--Select--"></asp:ListItem>
+                        <asp:ListItem Value="0" Text="0&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                        <asp:ListItem Value="1" Text="1&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                        <asp:ListItem Value="2" Text="2&nbsp;&nbsp;&nbsp;"></asp:ListItem>
+                    </asp:DropDownList>
+                        </td>
+                        <td style="background-color:#e6ccff"> <textarea id="txtskills6" class="input" runat="server" cols="50" rows="5" onkeypress="AlphaNumeric_NoSpecialChars(event);"></textarea>
+                        </td>
+                    </tr>
+                        <asp:HiddenField runat="server" ID="HiddenField6" />
+            </table>
+             <asp:Button ID="btnsubmit" runat="server" Text="Submit" BackColor="LightBlue"  onclick="btnsubmit_Click" CssClass="savebutton" onclientclick="javascript: return rbSelectedValue();" />        
+        </div>    
+    </form>
+</body>
+</html>

@@ -1,0 +1,58 @@
+﻿<ion-view>
+    <div >
+        <div class="bar bar-subheader noborder" ng-hide="view_MR">
+            <div class="item item-input item-selectH noborder">
+                <div class="input-label cwhite">Headquarters :</div>
+                <div class="cwhite" style="width:80%;border-bottom:solid #4cff00 1px;" ng-click="openModal(allsubs, 40)">
+                    {{(MnthSumm.subordinate.selected.id| getValueforIDD : {'collection' : allsubs}).name || ("Select the Fieldforce Name" | translate)  }}
+                </div>
+            </div>
+        </div>
+        <div class="bar bar-subheader noborder" style="top:{{subhdTop}};">
+            <label class="item item-input item-date noborder">
+                <div class="input-label cwhite">Month - Year :</div>
+                <input type="date" ng-model="mnthDt" ng-change="getMonthReports();getOfficeWorkReports();" />
+            </label>
+        </div>
+    </div>
+    <ion-content style="background-color:#f6eeee;top:{{CntvwTop}};">
+        <div class="card Tbrd{{value[0].Desig_Code}}" ng-repeat="(key, value) in MnthDCRList | orderBy: 'Adate' | groupBy:'Adate'">
+            <h4 style="color:#39ac08;"> {{value[0].Adate}}<span class="item-note propCase" style="color:#39ac08;white-space:nowrap !important;">{{value[0].wtype}}</span></h4>
+            <div class="propCase"><span ng-if="value[0].HalfDay_FW_Type">Halfday : <b style="color:#cf9305">{{value[0].HalfDay_FW_Type}}</b></span>
+                <div class="item-note" ng-if="value[0].FWFlg=='F'||(value[0].FWFlg==null&&value[0].Drs!=0)">
+                    <table style="border-collapse:collapse" border="1">
+
+                        <tr><td>DR</td><td  ng-hide="ChmNeed">CH</td><td ng-hide="StkNeed">ST</td><td ng-hide="UNLNeed">UL</td><td ng-if="cip_need==0">CIP</td></tr>
+                        <tr>
+                            <td ng-click="ViewDetail(value[0].ACode,1,value[0].Adate)">{{value[0].Drs}}</td>
+                            <td  ng-hide="ChmNeed" ng-click="ViewDetail(value[0].ACode,2,value[0].Adate)">{{value[0].Chm}}</td>
+                            <td ng-hide="StkNeed" ng-click="ViewDetail(value[0].ACode,3,value[0].Adate)">{{value[0].Stk}}</td>
+                            <td ng-hide="UNLNeed" ng-click="ViewDetail(value[0].ACode,4,value[0].Adate)">{{value[0].Udr}}</td>
+
+                            <td ng-if="cip_need==0" ng-click="ViewDetail(value[0].ACode,6,value[0].Adate)">{{value[0].Cip}}</td></tr>
+                    </table>
+                </div>
+            </div>
+            <div class="propCase" ng-if="value[0].FWFlg=='F'">Worked At : <b style="color:#4800ff">{{value[0].TerrWrk}}</b></div>
+            <p class="propCase rmks">{{value[0].Remarks}}</p>
+		   <button class="button button-clear button-primary pull-left" ng-if="value[0].Drs!=0&& value[0].FWFlg=='F'&&mapViewReport==0" ng-click="vibrate();map(value[0].ACode,1,value[0].Adate)">Map</button>
+                <!--
+                <div class="item item-text-wrap">{{value[0].wtype}}</div>
+                <div class="item item-text-wrap"></div>
+                <div class="item item-text-wrap"></div>
+                <div class="item item-text-wrap"></div>
+                <div class="item item-text-wrap"></div>
+        --><br/>
+		 <ion-list  ng-if="officework_home==0">
+			 <h4 style="background-color:#f6eeee">Office Work</h4>
+            <ion-item class="propCase"  ng-if="x.Adate_offWork==value[0].Adate" ng-repeat="x in officeWork | orderBy: 'Adate_offWork'" >
+			
+                <h2 style="color:#39ac08;"><b>{{x.wTypeName}}</b></h2>
+                <p>Check In : <b style="color:#7e0ca5">{{x.start_time}}</b></p>
+                        <p>Check Out : <b style="color:#7e0ca5">{{x.end_time}}</b></p>          
+                <p style="white-space:pre-wrap !important">Remarks : <b style="color:#7e0ca5">{{x.remarks}}</b></p>
+            </ion-item>
+        </ion-list>
+            </div>
+    </ion-content>
+</ion-view>

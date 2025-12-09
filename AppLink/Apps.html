@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAN SFE App Download</title>
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      background: linear-gradient(to right, #f4f4f4, #dfe9f3);
+      color: #333;
+    }
+
+    .banner {
+      background: linear-gradient(90deg, #C90F24, #E22034, #ffa000);
+      display: flex;
+      align-items: center;
+      padding: 10px 20px;
+      color: white;
+    }
+
+    .banner-title {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    #apps_download {
+      text-align: center;
+      margin: 60px 15px;
+    }
+
+    .app-info {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #E22034;
+    }
+
+    .file-size,
+    .last-updated {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 6px;
+    }
+
+    .download-btn {
+      padding: 12px 25px;
+      background-color: #E22034;
+      color: white;
+      border-radius: 8px;
+      font-size: 18px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .download-btn:hover {
+      background-color: #C90F24;
+    }
+
+    .progress-container {
+      margin-top: 25px;
+      width: 30%;
+      max-width: 400px;
+      margin-left: auto;
+      margin-right: auto;
+      display: none;
+    }
+
+    .progress-bar {
+      width: 100%;
+      background-color: #ccc;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 20px;
+      width: 1%;
+      background: linear-gradient(90deg, #C90F24, #E22034, #ffa000);
+      text-align: center;
+      color: white;
+      font-size: 14px;
+      line-height: 16px;
+      transition: width 0.3s;
+    }
+
+    .downloading-text {
+      margin-top: 8px;
+      font-size: 15px;
+      color: #444;
+      display: none;
+    }
+
+    #success-message {
+      display: none;
+      text-align: center;
+      margin-top: 25px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    #success-message h2 {
+      animation: slideIn 1s ease-in-out;
+    }
+
+    #success-message img {
+      width: 90px;
+      margin-top: 10px;
+      animation: zoomIn 1s ease-in-out;
+    }
+
+    footer#footer1 {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      height: 40px;
+      background-color: #333;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    .toast {
+      visibility: hidden;
+      min-width: 250px;
+      background-color: #C90F24;
+      color: white;
+      text-align: center;
+      border-radius: 6px;
+      padding: 10px 16px;
+      position: fixed;
+      z-index: 1;
+      left: 50%;
+      bottom: 60px;
+      transform: translateX(-50%);
+      font-size: 16px;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.3);
+    }
+
+    .toast.show {
+      visibility: visible;
+      animation: fadeInOut 3s;
+    }
+
+    @keyframes fadeInOut {
+      0% { opacity: 0; bottom: 40px; }
+      20% { opacity: 1; bottom: 60px; }
+      80% { opacity: 1; bottom: 60px; }
+      100% { opacity: 0; bottom: 40px; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.5); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    @media screen and (max-width: 600px) {
+      .banner-title {
+        font-size: 20px;
+      }
+
+      .app-info {
+        font-size: 18px;
+      }
+
+      .download-btn {
+        font-size: 16px;
+        padding: 10px 20px;
+      }
+
+      .file-size,
+      .last-updated {
+        font-size: 14px;
+      }
+
+      .progress-container {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">No internet connection</div>
+
+  <!-- Header -->
+  <div class="banner">
+    <div class="banner-title">SAN SFE</div>
+  </div>
+
+  <!-- Download Section -->
+  <div id="apps_download">
+    <div class="app-info">SAN SFE App - Version 1.7.5</div>
+    <div class="file-size">File Size: 59.85 MB</div>
+    <div class="last-updated">Last Updated: 04-October-2025</div>
+
+    <button class="download-btn" onclick="startDownload()">Click Here to Download App</button>
+
+    <div class="progress-container" id="progress-container">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill">0%</div>
+      </div>
+      <div class="downloading-text" id="downloading-text">Downloading...</div>
+    </div>
+
+    <div id="success-message">
+      <h2>Download Completed Successfully!</h2>
+      <img src="https://cdn-icons-png.flaticon.com/512/845/845646.png" alt="Success">
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="footer1">
+    &copy; 2025 SANeForce. All Rights Reserved. Contact: +91-97890 48264
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.className = 'toast show';
+      setTimeout(() => {
+        toast.className = toast.className.replace('show', '');
+      }, 3000);
+    }
+
+    function startDownload() {
+      if (!navigator.onLine) {
+        showToast("No internet connection");
+        return;
+      }
+
+      const url = "uploads/SANSFE_V_1.7.5.apk";
+
+      const progressContainer = document.getElementById('progress-container');
+      const progressFill = document.getElementById('progress-fill');
+      const successMessage = document.getElementById('success-message');
+      const downloadingText = document.getElementById('downloading-text');
+
+      progressContainer.style.display = 'block';
+      downloadingText.style.display = 'block';
+      successMessage.style.display = 'none';
+
+      const xhr = new XMLHttpRequest();
+      xhr.open("GET", url, true);
+      xhr.responseType = "blob";
+
+      xhr.onprogress = function (e) {
+        if (e.lengthComputable) {
+          const percent = Math.round((e.loaded / e.total) * 50);
+          progressFill.style.width = percent + "%";
+          progressFill.textContent = percent + "%";
+        }
+      };
+
+      xhr.onload = function () {
+        if (xhr.status === 200) {
+          const blob = new Blob([xhr.response], { type: "application/vnd.android.package-archive" });
+          const link = document.createElement("a");
+          link.href = window.URL.createObjectURL(blob);
+          link.download = "SANSFE_V_1.7.5.apk";
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          downloadingText.style.display = 'none';
+          progressFill.style.width = "100%";
+          progressFill.textContent = "100%";
+          successMessage.style.display = 'block';
+        } else {
+          showToast("Download failed. Please try again.");
+        }
+      };
+
+      xhr.onerror = function () {
+        showToast("Download error occurred.");
+      };
+
+      xhr.send();
+    }
+  </script>
+
+</body>
+</html>

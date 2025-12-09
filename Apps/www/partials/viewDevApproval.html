@@ -1,0 +1,51 @@
+﻿<ion-view>
+        <div class="bar bar-subheader noborder">
+                <select  ng-model="month" ng-change="showSelectMonth(month)">
+				<option value="All" selected>All</option>  
+                     <option value="1">January</option>
+                     <option value="2">February</option>
+                     <option value="3">March</option>  
+                    <option value="4">April</option>  
+                    <option value="5">May</option> 
+                     <option value="6">June</option>  
+                    <option value="7">July</option>  
+                    <option value="8">August</option>  
+                    <option value="9">September</option>  
+                    <option value="10">October</option> 
+                     <option value="11">November</option>  
+                    <option value="12">December</option>  
+					
+                </select>
+                <select ng-model="year" ng-change="showSelectYear(year)" >
+                  <option ng-repeat="item in years" ng-selected="{{item.val==year}}" value="{{item.val}}">{{item.val}}</option>
+            
+                </select>
+                   
+            </div>
+    <ion-content>    
+	<br/>
+     Patient Information
+<div ng-repeat="(i,x) in Dev" style="background-color: rgb(241, 241, 241)">
+  <div class="row">
+  <div class="col col-33">
+      {{x.sf_name}}
+  </div>
+
+
+  <div class="col col-25">
+    {{x.missed_date}}
+  </div>
+  <div class="col">
+      <button class="button button-small  button-balanced" ng-click="approval(x.sf_code,x.missed_date,x.sl_no)">Approve</button>
+    </div>
+</div>
+
+</div>  
+       
+</ion-content>
+   <ion-footer-bar class="bar-dark">
+        <button class="button button-assertive buttonClear pull-left" ng-click="vibrate();goBack()">
+            &nbsp;&nbsp;&nbsp;<i class="icon ion-arrow-left-c"></i>&nbsp;&nbsp;&nbsp;
+        </button>
+    </ion-footer-bar>
+</ion-view>

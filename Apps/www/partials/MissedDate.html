@@ -1,0 +1,108 @@
+<ion-view>
+    <ion-content>
+                <!-- <ion-list ng-if="success">
+                    <ion-item  href="#/fmcg/manageDataView?myChoice={{customer.id}}" ng-repeat="customer in customers">
+        
+                        {{ customer.name}}
+                        <span class="badge badge-assertive" ng-if="customer.count">{{customer.count}}</span>
+                    </ion-item>
+                </ion-list> -->
+        <div class="list list-inset">
+            <!--<div class="item item-divider" ng-if="owsuccess">-->
+            <div class="select-component">
+
+                <div class="label">
+                    <div class="label-text">Missed Date</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div  class="input-css" ng-click="vibrate();openModal('miss_date', 305,MISDt.subordinate.id )">
+						
+						{{(MISDt.Detail.selected.id | getValueforIDD : {'collection' : missed}).name  || ("Select Missed Date" | translate)}}
+                            <!--{{(Mypln.worktype.selected.id| getValueforIDD : {'collection' : worktypes}).name || "Select Missed Date" }}-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+			<div class="select-component">
+
+                <div class="label">
+                    <div class="label-text">Work Type</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div  class="input-css" ng-click="vibrate();openModal('mas_worktype', 101,MISDt.subordinate.id)">
+                            {{(Mypln.worktype.selected.id| getValueforIDD : {'collection' : worktypes}).name || ("Select the Work Type" | translate) }}
+                        </div>
+                    </div>
+                </div>
+            </div>
+			    <div ng-if="Mypln.worktype.selected.FWFlg != 'F'">                
+              <div class="select-component" ng-hide="view_MR"  >
+                <div class="label">
+                    <div class="label-text">Headquarters</div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div class="input-css" ng-click="openModal('subordinate_master', 18)">
+                            {{(MISDt.subordinate.id| getValueforIDD : {'collection' : subordinates}).name || ("Select the Headquarters" | translate)  }}
+                        </div>
+                    </div>
+                </div>
+            </div>  
+            <div ng-if="Mypln.worktype.selected.TerrSlFlg == 'Y'"> 
+            <div class="select-component" >
+                <div class="label">
+                    <div class="label-text">{{wrk_area_Name}} </div>
+                </div>
+                <div class="select-box">
+                    <div class="input-box">
+                        <div class="input-css" ng-click="vibrate();openModal('town_master', 2, MISDt.subordinate.id)">
+                            {{(fmcgData.cluster.selected.id| getValueforIDD : {'collection' : clusters}).name || ("Select the "+wrk_area_Name | translate)}}
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+          </div>
+           
+        
+            <div ng-if="Mypln.worktype.selected.FWFlg == 'F'">
+				<div class="item item-text-wrap" ng-click="addMiss(1);">
+					<a ><b>Doctor</b></a><span class="badge badge-assertive">{{MISDt.Docs.length}}</span><span> </span>
+				</div>
+				<div class="item item-text-wrap" ng-hide="ChmNeed" ng-click="addMiss(2);">
+					<a ><b>Chemist</b></a> <span class="badge badge-assertive ">{{MISDt.Chems.length}}</span> 
+				</div>
+				<div class="item item-text-wrap" ng-hide="StkNeed" ng-click="addMiss(3);">
+					<a ><b>Stockist</b> </a><span class="badge badge-assertive">{{MISDt.Stks.length}}</span> 
+				</div> 
+				<div class="item item-text-wrap" ng-hide="UNLNeed" ng-click="addMiss(4);">
+					<a ><b>UnListed Doctor</b></a> <span class="badge badge-assertive">{{MISDt.Ndrs.length}}</span> 
+                </div> 
+                <div class="item item-text-wrap" ng-if="cip_need==0" ng-click="addMiss(5);">
+					<a ><b>CIP</b></a> <span class="badge badge-assertive">{{MISDt.Cips.length}}</span> 
+				</div> 
+            </div> 
+			<br>
+			<div class=""  ng-if="Mypln.worktype.selected.FWFlg != 'F'">
+
+                <div class="label">
+                    <div class="label-text">Remarks</div>
+                </div>
+                <textarea ng-model="MISDt.remarks" rows="5" class="textarea-css" ng-click="vibrate();" placeholder="Enter the Remarks ">
+                     
+                </textarea>
+            </div>	
+				
+        </div>
+		
+    </ion-content>
+	 <ion-footer-bar class="bar-dark">
+       <!-- <button class="button button-assertive buttonClear pull-left" ng-click="vibrate();goBack()">
+            &nbsp;&nbsp;&nbsp;<i class="icon ion-arrow-left-c"></i>&nbsp;&nbsp;&nbsp;
+        </button>-->
+               <button class="button buttonClear  button-balanced pull-right" ng-click="vibrate();save()">Submit</button>
+
+    </ion-footer-bar>
+</ion-view>

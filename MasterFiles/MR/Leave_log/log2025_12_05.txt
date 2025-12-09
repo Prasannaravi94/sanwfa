@@ -1,0 +1,4 @@
+Log Entry :05 December 2025 10:48:08 SF :MR10658 Leave_Id : 54882
+msg:Incorrect syntax near 'yielder'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

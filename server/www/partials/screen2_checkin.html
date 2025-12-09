@@ -1,0 +1,120 @@
+<ion-view>
+<style>
+table_spec, th{
+    border: 1px solid #cc2311;
+}
+</style>
+    <ion-content>
+
+        <!--        <a-select ng-model="currentSelection.name" field="name" data-options="worktype" data-label="{{'Select an option'}}"  data-change-callback="callback(value)">
+                 
+                         </a-select>-->
+         
+        <div class="list list-inset" ng-if="GEOTagNeed != 1&&cip_need==0">  
+            
+                <div class="select-component">  
+                        <div class="label">
+                                <div class="label-text">Institute</div>  
+                            </div>    
+                            <div class="select-box">
+                <div class="input-box">
+                        <div class="input-css"  ng-if="MISDt.currentid != 0 " >
+                            {{(fmcgData.hospital.selected.id| getValueforIDD : {'collection' : hospitals}).name  || ("Select Institute" | translate)}}
+                        </div>   
+                        <div class="input-css"  ng-if="MISDt.currentid == 0 " ng-click="vibrate();openModal('hospital_master', 209, fmcgData.subordinate.selected.id)">
+                            {{(fmcgData.hospital.selected.id| getValueforIDD : {'collection' : hospitals}).name  || ("Select Institute" | translate)}}
+                        </div>         
+                    </div></div>
+                </div>    </div>  
+        
+              <div class="list list-inset" ng-if="fmcgData.customer.selected.id == 5&&cip_need==0">  
+            
+                <div class="select-component">  
+                        <div class="label">
+                                <div class="label-text">Institute</div>  
+                            </div>    
+                            <div class="select-box">
+                <div class="input-box">
+                        <div class="input-css"  ng-if="MISDt.currentid != 0 " >
+                            {{(fmcgData.hospital.selected.id| getValueforIDD : {'collection' : hospitals}).name  || ("Select Institute" | translate)}}
+                        </div>   
+                        <div class="input-css"  ng-if="MISDt.currentid == 0 " ng-click="vibrate();openModal('hospital_cip_master', 209, fmcgData.subordinate.selected.id,'cip_b')">
+                            {{(fmcgData.hospital.selected.id| getValueforIDD : {'collection' : hospitals}).name  || ("Select Institute" | translate)}}
+                        </div>         
+                    </div></div>
+                </div>    </div>  
+             
+              
+        <!--<div class="badge badge-assertive " style="float:left;">
+                  <div style="color:white" ><span style="float: right" >{{today1}}</span></div>  
+                </div>
+            <div class="badge badge-assertive" style="float:right;">
+                    <div class="label-text">{{Message | date:'mm:ss'}}</div>  
+                </div>
+            <input type="button" value="Start Timer" ng-click="StartTimer()" /> -->
+         
+               
+        <div class="list list-inset"  ng-if="fmcgData.customer.selected">  
+                            
+        <div class="select-component">                     
+		 <div style="float: right;" ng-if="quickadd==0&& (CusCheckInStatus==0||CusCheckInStatus==2)" ng-click="quick_add()">
+				<button style="background-color: #6e6c6b;color: white;" class="">Add New</button>
+			</div>
+                <div class="label">
+                    <div class="label-text">{{(fmcgData.customer.selected.id| getValueforIDD : {'collection' : customers}).name}}</div>  
+                </div> 
+                 	
+                <div class="select-box" >
+                
+					
+                    <div class="input-box" ng-if="fmcgData.customer.selected.id == 1">
+                        <div class="input-css"  ng-if="CusCheckInStatus==1">
+                            {{(fmcgData.doctor.selected.id| getValueforIDD : {'collection' : doctors}).name  || ("Select "+DrCap | translate)}}
+                        </div>  
+                         <div class="input-css" ng-if="(CusCheckInStatus==0||CusCheckInStatus==2)&&cip_need==0" ng-click="vibrate();openModal('doctor_master',6, fmcgData.subordinate.selected.id,'cip')">
+                            {{(fmcgData.doctor.selected.id| getValueforIDD : {'collection' : doctors}).name  || ("Select "+DrCap | translate)}}
+                        </div> 
+                        <div class="input-css" ng-if="(CusCheckInStatus==0||CusCheckInStatus==2)&&cip_need!=0" ng-click="vibrate();openModal('doctor_master',6, fmcgData.subordinate.selected.id)">
+                            {{(fmcgData.doctor.selected.id| getValueforIDD : {'collection' : doctors}).name  || ("Select "+DrCap | translate)}}
+                        </div>        
+                    </div>
+                 
+                
+                  
+                </div>
+            </div>
+            
+            
+		
+        	  <div class="select-component1" ng-if="CusCheckInStatus==1">
+
+                <div class="label">
+                    <div class="label-text">Remarks </div>
+					
+                </div>
+                <textarea ng-model="fmcgData.checkinremarks" rows="5" class="textarea-css" ng-click="vibrate();" placeholder="Enter the Remarks">
+                     
+                </textarea>
+            </div>
+
+     
+		
+	  </div> 
+			
+                  			
+		
+		
+    </ion-content>
+    <ion-footer-bar class="bar-dark">
+
+    
+		     <button ng-if="CusCheckInStatus==1||CusCheckInStatus==2" class="button  button-balanced buttonClear pull-left"ng-click="vibrate();call()">&nbsp;&nbsp;&nbsp;Activity&nbsp;&nbsp;&nbsp;</button>
+
+		      <button ng-if="CusCheckInStatus==1" class="button  button-balanced buttonClear pull-right"ng-click="vibrate();checkout()">&nbsp;&nbsp;&nbsp;Check Out&nbsp;&nbsp;&nbsp;</button>
+
+        
+     <button ng-if="CusCheckInStatus==0||CusCheckInStatus==2" class="button  button-balanced buttonClear pull-right"ng-click="vibrate();checkin()">&nbsp;&nbsp;&nbsp;Check In&nbsp;&nbsp;&nbsp;</button>
+	
+         </ion-footer-bar>
+</ion-view>
+

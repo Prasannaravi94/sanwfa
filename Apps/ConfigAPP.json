@@ -1,0 +1,4022 @@
+[
+	{
+		"key": "FIRSTKEY",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "2",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "CYT1818",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "2",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "DHPL6108",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "3",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NLPL2718",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "4",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AIGH2202",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_native.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "19",
+			"logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "YHSL2918",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "5",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "FDCI1318",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "6",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "STYP1218",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "8",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NMDL2018",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "7",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "BAMS7119",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "8",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "TMIT2209",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "11",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "MCOH4419",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "12",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NANE2449",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "13",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NCRI2449",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "14",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NMAX2449",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "15",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "TMSN9519",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "16",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "YSDA1099",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "17",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "MNPL1999",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_native.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "19",
+			"logoimg": "apps/eDetCompImg/MANIPAUL.png",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "SFWL3099",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "19",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "KVRY1119",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "20",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/KVRY1119.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "DEMOH1219",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "21",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMOH1219.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "SBI2319",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "22",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/SBI2319.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LIFE1012",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "10",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMOH1219.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NEO1620",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "9",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/NEO1620.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "MGRM1020",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "23",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "ARTI3020",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "24",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/AARTHI.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "SMAX1220",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "25",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "HBHD1220",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "26",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NEST2042",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "27",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NDEMO2903",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_native.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "19",
+			"logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "ASTR7820",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "29",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "VHBC2182",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "30",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "VHBG2182",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "31",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "VHBP2182",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "32",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "RLBS1492",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "33",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "RICH1210",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_native.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "34",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NSMX1510",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_native.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "25",
+			"logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LFCL1117",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "35",
+			"logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "BEWL1121",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "36",
+			"logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "EYEF1123",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "37",
+			"logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "QBIX1210",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "38",
+			"logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "MHMP1812",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "39",
+			"logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "SLS2612",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "40",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "DEMO2903",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "1",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "PPFZ0902",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "41",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AIGHL2202",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "19",
+			"logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NOVA2303",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_native.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"division": "43",
+			"logoimg": "iOSServer/eDetCompImg/DEMO2903IC.png",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "ISHA2903",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "44",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "RAME2306",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_native.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "45",
+			"logoimg": "apps/eDetCompImg/RAME.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NCYT1818",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_native.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "2",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "APEX2407",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "46",
+			"logoimg": "iOSServer/eDetCompImg/APEX.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "APEX2407",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "46",
+			"logoimg": "iOSServer/eDetCompImg/APEX.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "FERT1408",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "47",
+			"logoimg": "apps/eDetCompImg/FERTY.PNG",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "USN2608",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "48",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "MHPL2808",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "49",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "TABH2909",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "50",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "STLS1210",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "51",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "TEST",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native_test.php?axn=",
+			"iosurl": "Server/db_native_test.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "51",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "MILL2810",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "52",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "RHPL2211",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "53",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "BIOE7010",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "54",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "TEST123",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native_test_1.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "54",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "PCPL8322",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "55",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "MIAH4422",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "56",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "MSSH2022",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "57",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "PPPL2122",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "58",
+			"logoimg": "apps/eDetCompImg/PPPL2122.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "PATH2722",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "59",
+			"logoimg": "apps/eDetCompImg/PATH2722IC.PNG",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NOCC3022",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "60",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "cip",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_nativeCip.php?axn=",
+			"iosurl": "Server/db_nativeCip.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "60",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "1234",
+		"config": {
+			"weburl": "http://saneforce.in/",
+			"baseurl": "server_sanwfa/db_v53.php?axn=",
+			"appurl": "server_sanwfa/db_native.php?axn=",
+			"iosurl": "server_sanwfa/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "60",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "WANI2222",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "61",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "MAHC2222",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "62",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "test222",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native_fdtest.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "62",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NEST1822",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "63",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "DEVA1622",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "64",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "ACUR2322",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "65",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "BRLH2322",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "66",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NRAV2522",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "67",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "PRIS2322",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "68",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "BINS1022",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "69",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "VMCH1222",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "70",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "SATY1422",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "71",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "UNHA1922",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "72",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "ASTRA102",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "73",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "KLPL2216",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "74",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "DEXA2022",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "75",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "DEXA2022",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "75",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NELS2022",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "76",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "OASIS123",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "77",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "ASGH2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "78",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LOTUS123",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "79",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "PMED2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "80",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "MOM30123",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "81",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "DBAR",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_AR.php?axn=",
+			"appurl": "Server/db_AR.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "081",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "CIMS2523",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "82",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "VAST2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "83",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "MEDFO163",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "84",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "SSAB2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "85",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AZAL2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "86",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "ARTEM264",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "87",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "MEDI2523",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "88",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "JERH2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "89",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NLSC2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "90",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "PRAS2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "91",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "WFA123",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "91",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "DOC123",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "91",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "SAHAJ623",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "92",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "GMSH2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "94",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "TDPH2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "93",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "THCS2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "95",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "THCB2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "96",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "THCG2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "97",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "THCM2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "98",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "CLTD2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "99",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "THCH2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "100",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "THCE2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "101",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "THCT2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "102",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "THCC2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "103",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "THUG203",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "104",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "SHST1423",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "105",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "JRRC2823",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "106",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "MEDS1923",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "107",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "GSL2123",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "108",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "ASHRO123",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "109",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LCPL1023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "110",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NOVO1023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "111",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "HOSP123",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native_app.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "110",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "CBIN2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "112",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "CBIT2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "113",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AMHC2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "114",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "GEMH2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "115",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "SKCC1823",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "116",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AMHH2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "118",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AMHD2023",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "119",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "VIKA2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "120",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "HHSL2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "121",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AHON2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "122",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "BBHC2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "123",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "PPCL2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "124",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "CHLS2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "125",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NETRA123",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "126",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "ASMY2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "127",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "CHRC2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "128",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AIGH2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "129",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NMEDD123",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "130",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "DRRH2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "131",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NAPH2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "132",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "SVMP2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "133",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AMARIX24",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "134",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "VPSL2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "135",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "ROCHE123",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "136",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "THCC2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "137",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "TIME",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "137",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "PDSC2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "138",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LCEH2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "139",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LCUG2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "140",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LCKE2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "141",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LCRW2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "142",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LCZA2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "143",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LCCG2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "144",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LCMA2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "145",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LCTC2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "146",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LCMD2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "147",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "PLUS2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "149",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "THLA2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "150",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LCCM2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "151",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "VIMS2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "152",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LCSE2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "153",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "VRRD2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "155",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AINS2024",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "156",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AMAR2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "158",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "POPH2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "159",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "DKTT2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "160",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "TEST456",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app_test.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "160",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "GMDS2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "162",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AAHE2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "163",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "BAPU2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "161",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AMHC2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "164",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "ALBA2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "165",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "PPPL2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "166",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "LEAVE2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app_leave.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "166",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AMERIX12",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "167",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "HEAR2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "168",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "HOSM2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "169",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AHNH2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "154",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "HHRC2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "171",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "BHOS2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "172",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "NEOM2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "173",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "APOLLO25",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "175",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "APTR2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "176",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "APCO2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "177",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "KIMS2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "178",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "HLST2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "179",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "JLLH2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "180",
+			"logoimg": "apps/eDetCompImg/JUPITER.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "ORCHID12",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "181",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "ALPL2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "182",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "AVMC2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "184",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "HACC2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "185",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "HAZN2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "186",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	},
+	{
+		"key": "XTRA2025",
+		"config": {
+			"weburl": "http://app.sanwfa.info/",
+			"baseurl": "Server/db_v53.php?axn=",
+			"appurl": "Server/db_native.php?axn=",
+			"iosurl": "Server/db_native.php?axn=",
+			"syncurl": "api/api_pharma?",
+			"sfeurl": "server/db_native_app.php?axn=",
+			"vCardUrl": "Visiting_Card/",
+			"mailPath": "MasterFiles/Mails/Attachment/",
+			"uploadPath": "SFM/medUpDt/",
+			"optionFiles": "MasterFiles/Options/Files/",
+			"division": "187",
+			"logoimg": "apps/eDetCompImg/DEMO2903IC.png",
+			"mediaPath": "MasterFiles/media_recorder/",
+			"PDpath": "",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?"
+		}
+	}
+]

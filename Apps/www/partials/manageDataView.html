@@ -1,0 +1,138 @@
+<ion-view>
+    <ion-content>
+        <ion-list>
+             <div style="color:blue;font-weight:bold;background: cornsilk;" align="center" >With Activity</div>
+            <ion-item class="item" ng-repeat="draft in drafts" item="draft" ng-show="draft.customer.selected.id == myChoice" >
+                <div class="data-table">                   
+                    <div class="ro" ng-if="draft.doctor">
+                        <div class="co">
+                            {{DrCap}} Name
+                        </div>
+                        <div class="co">{{draft.doctor.name}}
+                        </div>                        
+                    </div>
+                    <div class="ro" ng-if="draft.stockist">
+                        <div class="co">
+                            {{StkCap}} Name
+                        </div>
+                        <div class="co">
+                            {{draft.stockist.name}}
+                        </div>                        
+                    </div>
+                    <div class="ro" ng-if="draft.chemist">
+                        <div class="co">
+                            {{ChmCap}} Name
+                        </div>
+                        <div class="co">
+                            {{draft.chemist.name}}
+                        </div>                        
+                    </div>
+                    <div class="ro" ng-if="draft.uldoctor">
+                        <div class="co">
+                            {{NLCap}} Name
+                        </div>
+                        <div class="co">
+                            {{draft.uldoctor.name}}
+                        </div>                        
+                    </div>
+                    <div class="ro" ng-if="draft.cip">
+                            <div class="co">
+                               CIP Name
+                            </div>
+                            <div class="co">
+                                {{draft.cip.name}}
+                            </div>                        
+                        </div>
+                        <div class="ro" ng-if="draft.hospital">
+                                <div class="co">
+                                   Hospital Name
+                                </div>
+                                <div class="co">
+                                    {{draft.hospital.name}}
+                                </div>                        
+                            </div>
+                    <div class="ro">
+                        <div class="co">
+                            {{wrk_area_Name}}
+                        </div>
+                        <div class="co">
+                            {{draft.cluster.name }}
+                        </div>                        
+                    </div>
+                    <div class="ro">
+                        <div class="co">
+                            Meet Time
+                        </div>
+                        <div class="co">
+                            {{draft.entryDate| date:'medium'}}
+                        </div>                        
+                    </div>
+                </div> 
+
+                <ion-option-button class="button-calm"
+                                   ng-click="vibrate();edit(draft)">
+                    Edit
+                </ion-option-button>
+                <ion-option-button class="button-energized"
+                                   ng-click="vibrate();preView(draft)">
+                    View
+                </ion-option-button>
+                <ion-option-button class="button-assertive"
+                                   ng-click="vibrate();deleteDraft(draft)">
+                    Delete
+                </ion-option-button>
+                <div class="toggle-swipe button button-icon ion-arrow-left-b">
+                </div>
+            </ion-item>
+        </ion-list>
+		       <ion-list ng-if="CustSrtNd==0">
+			   <div style="color:blue;font-weight:bold;background: cornsilk;"align="center">With Out Activity</div>
+            <ion-item ng-repeat="(key, value) in CustAttendance_App | orderBy: 'name' | groupBy:'name'" class="propCase">
+			
+	
+                <h2 style="color:#39ac08;"><b>{{value[0].name}}</b><span class="item-note propCase" style="color:#39ac08;white-space:nowrap !important;">{{value[0].vtime}}</span></h2>
+			<br/>
+	<div class="row"  style="background-color:#f6eeee">
+ 
+  <div class="col col-25" style="color:black;font-weight:bold;">
+ Check In
+  </div>
+ 
+ 
+ 
+  <div class="col col-25" style="color:black;font-weight:bold;">
+      Check Out
+  </div>
+     <div class="col" style="color:black;font-weight:bold;">
+    C.O Remrks
+  </div>
+</div>		 
+
+
+
+  
+
+
+<div class="row"  ng-repeat="x in value | orderBy: 'start_time'" style="background-color: rgb(241, 241, 241)">
+
+  <div class="col col-25">
+       {{x.start_time}}     
+  </div>
+
+  
+ 
+   <div class="col col-25">
+          {{x.end_time}}  
+  </div>
+<div class="col">
+        {{x.checkout_remarks}}
+  </div>
+
+
+
+</div>   
+				
+     </ion-item>
+        </ion-list>
+    </ion-content>
+</ion-view>

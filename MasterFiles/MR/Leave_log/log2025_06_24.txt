@@ -1,0 +1,4 @@
+Log Entry :24 June 2025 09:38:32 SF :MR8039 Leave_Id : 51565
+msg:Incorrect syntax near 'taking'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

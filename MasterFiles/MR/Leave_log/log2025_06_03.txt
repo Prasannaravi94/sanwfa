@@ -1,0 +1,4 @@
+Log Entry :03 June 2025 11:52:28 SF :MR7995 Leave_Id : 51164
+msg:Violation of PRIMARY KEY constraint 'PK_mas_Leave_Form'. Cannot insert duplicate key in object 'dbo.mas_Leave_Form'. The duplicate key value is (51164).
+The statement has been terminated. - Insert - Catch Exception
+-------------------------------

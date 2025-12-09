@@ -1,0 +1,7 @@
+Log Entry :13 January 2025 15:44:03 SF :MR3020 Leave_Id : 47712
+msg:Transaction (Process ID 96) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction. - Approve - Catch Exception
+-------------------------------
+Log Entry :13 January 2025 21:51:34 SF :MR8492 Leave_Id : 47744
+msg:Incorrect syntax near 'Doctor'.
+Unclosed quotation mark after the character string '   '. - Insert - Catch Exception
+-------------------------------

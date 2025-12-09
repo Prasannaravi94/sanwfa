@@ -1,0 +1,89 @@
+<ion-view class="ion-viewport">
+    <ion-content class="screen-parent">
+
+        <div class="row1">
+         <div class = "col col-50 col-offset-2" style="float:left;">  
+                <div class="div" ng-click="vibrate();
+                    goToCustomer(1)">
+                    <div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+                        
+						<a href="#/fmcg/dayReport"><img  width="50" height="49" src="img/dayreport.png">
+                        <div class="tex">Day Report</div></a>
+                    </div></div></div>
+
+        <div class = "col col-50 col-offset-2" style="float:left;"> 
+                <div class="div" >
+                    <div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+                        
+					   <a href="#/fmcg/dcrdata"><img  width="50" height="49" src="img/mntly_sum.png">
+                        <div class="tex">Monthly Summary</div></a>
+
+                    </div></div></div>
+          <div class = "col col-50 col-offset-2" ng-hide="StkNeed" style="float:left;"> 
+                <div class="div" >
+                    <div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+                        <a href="#/fmcg/tpview"><img  width="60" height="49" src="img/tp.png">
+                        <div class="tex">TP View</div></a>
+
+                    </div></div></div>
+         <div class = "col col-50 col-offset-2" style="float:left;"> 
+                <div class="div" >
+                    <div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+					<a href="#/fmcg/tpviewdt"><img  width="50" height="49" src="img/tpdate.png">
+                        
+                        <div class="tex">TP View Datewise</div></a>
+
+                    </div></div></div>
+          <div class = "col col-50 col-offset-2" style="float:left;"> 
+                <div class="div" >
+                    <div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+                        <a href="#/fmcg/precall"><img  width="50" height="49" src="img/precall.png">
+                        <div class="tex">Precall Analysis</div></a>
+
+                    </div></div></div>
+					 <div class = "col col-50 col-offset-2" style="float:left;"> 
+                <div class="div" >
+                    <div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+                        <a href="#/fmcg/doctorvisit"><img  width="60" height="59" src="img/doctor_next.png">
+                        <div class="tex">Doctor Next Visit</div></a>
+
+                    </div></div></div>
+						<div class = "col col-50 col-offset-2" style="float:left;"  ng-if="prod_det_need==0"> 
+		<div class="div" ng-click="vibrate();">
+				<div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+				
+				<a href="#/fmcg/productdetailing"><img  width="50" height="49" src="img/product_detailing.png">
+				<div class="tex">Product Detailing</div></a>
+	
+				</div>
+			</div>
+		</div>
+				 <!--    <div class = "col col-50 col-offset-2" style="float:left;"> 
+              
+                            	
+									  <div class="div" >
+                    <div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+                        <a href="#/fmcg/tpview"><img  width="60" height="49" src="img/tp.png">
+                        <div class="tex">Doctor Referrals</div></a>
+
+                    </div></div></div>
+									<div ng-if="prod_det_need==0" class = "col col-50 col-offset-2" style="float:left;"> 
+		<div class="div" ng-click="vibrate();">
+				<div   class="div-cont" style='width: 670px;border-radius: 20px;'>
+				
+				<a href="#/fmcg/productdetailing"><img  width="50" height="49" src="img/product_detailing.png">
+				<div class="tex">Product Detailing</div></a>
+	
+				</div>
+			</div>
+		</div>-->
+                </div>
+
+
+  
+    </ion-content>
+     <ion-footer-bar >
+        <marquee direction="left" style="color:red;font-weight:bold;" id="footer">After Adding the New Listed Doctors on web kindly do Master SYNC</marquee>
+
+   </ion-footer-bar>
+</ion-view>

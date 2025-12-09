@@ -1,0 +1,14 @@
+[
+	{
+		"key": "TEST123",
+		"config": {
+			"weburl": "http://sanwfa.info/",
+			"appurl": "server/db_gps.php?axn=",
+			"iosurl": "server/db_gps.php?axn=",
+			"division": "19",
+			"logoimg": "iOSserver/eDetCompImg/DEMO2903IC.png",
+			"reportPath": "/MasterFiles/Dashboard_Menu.aspx?",
+			"policyLink": "http://sansfe.info/privacy.html"
+		}
+	}
+]
